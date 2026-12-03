@@ -92,26 +92,25 @@ export function WelcomeSection() {
               : "md:sticky md:top-0 md:h-screen md:w-full md:overflow-hidden"
           }
         >
-          {!shouldReduceMotion && (
-            <motion.div
-              style={{ opacity: introTextOpacity }}
-              className="pointer-events-none hidden md:flex absolute top-20 left-0 right-0 z-20 justify-center text-center px-6"
-            >
-              <div className="space-y-2">
-                <p className="text-[10px] font-semibold uppercase tracking-[0.28em] text-brand-lavender">
-                  Chapter 02 · Enter the Landscape
-                </p>
-                <h2 className="font-serif text-3xl text-ink-primary">
-                  {RESORT_BRAND.storyHeadline}
-                </h2>
-              </div>
-            </motion.div>
-          )}
+          {/* Intro header visible across desktop, tablet, and mobile with navbar safe spacing */}
+          <motion.div
+            style={shouldReduceMotion ? undefined : { opacity: introTextOpacity }}
+            className="pointer-events-none flex absolute top-20 sm:top-24 left-0 right-0 z-20 justify-center text-center px-6"
+          >
+            <div className="space-y-1.5">
+              <p className="text-[9px] sm:text-[10px] font-semibold uppercase tracking-[0.26em] text-brand-lavender">
+                Chapter 02 · Enter the Landscape
+              </p>
+              <h2 className="font-serif text-xl sm:text-3xl text-ink-primary">
+                {RESORT_BRAND.storyHeadline}
+              </h2>
+            </div>
+          </motion.div>
 
           {/* Expanding Framed Container */}
           <motion.div
             style={shouldReduceMotion ? undefined : { clipPath }}
-            className="relative h-[70vh] md:h-full w-full overflow-hidden will-change-transform rounded-2xl md:rounded-none"
+            className="relative h-[74vh] md:h-full w-full overflow-hidden will-change-transform rounded-2xl md:rounded-none"
           >
             <motion.div
               style={shouldReduceMotion ? undefined : { scale: imageScale }}
@@ -125,6 +124,18 @@ export function WelcomeSection() {
                 className="object-cover"
               />
             </motion.div>
+
+            {/* Subtle Ambient Atmospheric Mist Movement */}
+            {!shouldReduceMotion && (
+              <div
+                aria-hidden="true"
+                className="animate-fog-drift pointer-events-none absolute -inset-x-16 bottom-0 h-[45%] blur-2xl opacity-55"
+                style={{
+                  background:
+                    "radial-gradient(ellipse at 50% 90%, var(--mist-violet), var(--mist-blue) 45%, transparent 75%)",
+                }}
+              />
+            )}
 
             {/* Atmospheric Theme Scrim */}
             <motion.div
@@ -141,31 +152,51 @@ export function WelcomeSection() {
               />
             </motion.div>
 
-            {/* Editorial Story Overlay emerging at full-bleed */}
+            {/* Editorial Story Overlay emerging at full-bleed (safe-area padded) */}
             <motion.div
               style={
                 shouldReduceMotion
                   ? undefined
                   : { opacity: fullTextOpacity, y: fullTextY }
               }
-              className="absolute inset-0 z-20 flex items-center justify-center px-6 md:px-10"
+              className="absolute inset-0 z-20 flex items-center justify-center px-5 pt-24 pb-20 sm:px-8 md:px-12"
             >
-              <div className="max-w-4xl text-center space-y-6">
-                <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-brand-lavender">
-                  Vandanmedu · Idukki, Kerala (Demo)
+              <div className="max-w-4xl text-center space-y-4 sm:space-y-6">
+                <p className="text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.26em] text-brand-lavender">
+                  Vandanmedu · Idukki, Kerala · 1,100m Highlands (Demo)
                 </p>
                 <h2 className="heading-editorial font-serif text-ink-primary">
                   Where Winter Mist{" "}
                   <span className="italic text-brand-lavender">Meets Stillness</span>
                 </h2>
-                <p className="mx-auto max-w-2xl text-sm leading-relaxed text-ink-secondary sm:text-base">
+                <p className="mx-auto max-w-2xl text-xs sm:text-base leading-relaxed text-ink-secondary">
                   {RESORT_BRAND.intro}
                 </p>
-                <p className="mx-auto max-w-xl text-xs leading-relaxed text-ink-muted">
+                <p className="mx-auto max-w-xl text-[11px] sm:text-xs leading-relaxed text-ink-muted">
                   {RESORT_BRAND.story}
                 </p>
               </div>
             </motion.div>
+
+            {/* Coordinated Element: Animated Editorial Progress Line & Location Coordinates */}
+            <div className="pointer-events-none absolute bottom-5 sm:bottom-8 left-6 right-6 sm:left-12 sm:right-12 z-20 flex items-center gap-4">
+              <span className="text-[9px] sm:text-[10px] font-semibold uppercase tracking-[0.22em] text-brand-lavender whitespace-nowrap">
+                9.74° N · 77.15° E (Demo)
+              </span>
+              <div className="relative h-[1.5px] flex-1 overflow-hidden bg-line-subtle">
+                <motion.div
+                  style={
+                    shouldReduceMotion
+                      ? { scaleX: 1 }
+                      : { scaleX: expandProgress }
+                  }
+                  className="absolute inset-0 origin-left bg-gradient-to-r from-brand-purple via-brand-lavender to-moss"
+                />
+              </div>
+              <span className="hidden sm:inline text-[10px] font-semibold uppercase tracking-[0.22em] text-ink-muted whitespace-nowrap">
+                Highland Sanctuary
+              </span>
+            </div>
           </motion.div>
         </div>
       </section>

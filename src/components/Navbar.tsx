@@ -9,6 +9,7 @@ import { FullscreenNav } from "@/components/FullscreenNav";
 import { ResortLogo } from "@/components/ResortLogo";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { LUXURY_EASE } from "@/lib/motion";
+import { triggerOpenConcierge } from "@/components/concierge/FloatingAIConcierge";
 
 const NAV_LINKS = [
   { href: "/", label: "Home" },
@@ -99,6 +100,15 @@ export function Navbar() {
                   </Link>
                 );
               })}
+
+              <button
+                type="button"
+                onClick={triggerOpenConcierge}
+                className="group relative py-2 text-[11px] font-medium uppercase tracking-[0.22em] text-ink-secondary/75 transition-colors hover:text-ink-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-lavender rounded-sm"
+              >
+                <span>AI Concierge</span>
+                <span className="mt-0.5 block h-[1.5px] w-0 bg-gradient-to-r from-brand-purple via-brand-lavender to-moss transition-all duration-300 group-hover:w-full" />
+              </button>
             </nav>
 
             <ThemeToggle />

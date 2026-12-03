@@ -6,6 +6,7 @@ import { ROOMS } from "@/data/resort-data";
 import { PageTransition, ClipRevealImage } from "@/components/MotionPrimitives";
 import { ScrollReveal } from "@/components/ScrollReveal";
 import { AccommodationsHero } from "@/components/AccommodationsHero";
+import { AccommodationsScrollExpansion } from "@/components/AccommodationsScrollExpansion";
 import { TopographicBackdrop } from "@/components/TopographicBackdrop";
 
 export const metadata = {
@@ -19,6 +20,9 @@ export default function AccommodationsPage() {
     <PageTransition>
       {/* Multi-Image Infinite Cinematic Hero Showcase */}
       <AccommodationsHero />
+
+      {/* Scroll-Driven Image Expansion Transition */}
+      <AccommodationsScrollExpansion />
 
       {/* Alternating Editorial Room Sections */}
       <section className="relative bg-surface-elevated text-ink-primary py-20 md:py-28">

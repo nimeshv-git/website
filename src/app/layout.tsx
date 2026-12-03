@@ -8,6 +8,7 @@ import { NavigationProgressBar } from "@/components/NavigationProgressBar";
 import { WinterSnowfall } from "@/components/WinterSnowfall";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import { VioletCursorCubes } from "@/components/VioletCursorCubes";
+import { FloatingAIConcierge } from "@/components/concierge/FloatingAIConcierge";
 
 const serif = Cormorant_Garamond({
   subsets: ["latin"],
@@ -71,6 +72,7 @@ export default function RootLayout({
             <Navbar />
             <main>{children}</main>
             <Footer />
+            <FloatingAIConcierge />
           </MotionProvider>
         </ThemeProvider>
       </body>

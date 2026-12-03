@@ -11,6 +11,7 @@ import { RESORT_BRAND, CORPORATE_10XDS } from "@/data/resort-data";
 import { ResortLogo } from "@/components/ResortLogo";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { TopographicBackdrop } from "@/components/TopographicBackdrop";
+import { triggerOpenConcierge } from "@/components/concierge/FloatingAIConcierge";
 
 interface FullscreenNavProps {
   isOpen: boolean;
@@ -184,6 +185,31 @@ export function FullscreenNav({ isOpen, onClose }: FullscreenNavProps) {
                     </motion.li>
                   );
                 })}
+                <li>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      handleClose();
+                      triggerOpenConcierge();
+                    }}
+                    className="group flex items-baseline gap-5 py-2 text-left focus-visible:outline-none"
+                  >
+                    <span className="font-sans text-xs tracking-[0.2em] text-brand-lavender/80 transition-colors group-hover:text-brand-lavender">
+                      05
+                    </span>
+                    <div className="space-y-1">
+                      <div className="flex items-center gap-3">
+                        <span className="font-serif text-3xl sm:text-5xl xl:text-6xl tracking-tight text-ink-muted transition-all duration-300 group-hover:text-ink-primary group-hover:translate-x-2">
+                          AI Concierge
+                        </span>
+                        <ArrowUpRight className="h-6 w-6 text-brand-lavender opacity-0 -translate-x-2 transition-all duration-300 group-hover:opacity-100 group-hover:translate-x-0" />
+                      </div>
+                      <p className="text-xs tracking-wide text-ink-muted">
+                        Open Interactive Voice, Chat &amp; Optional Avatar Popup
+                      </p>
+                    </div>
+                  </button>
+                </li>
               </ul>
             </nav>
 
