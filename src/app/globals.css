@@ -1,26 +1,207 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-serif: var(--font-serif), Georgia, serif;
+  --font-sans: var(--font-sans), system-ui, sans-serif;
+
+  /* Semantic Theme Tokens mapped to CSS variables */
+  --color-surface-base: var(--bg-base);
+  --color-surface-elevated: var(--bg-elevated);
+  --color-surface-forest: var(--bg-forest);
+  --color-surface-card: var(--bg-card);
+
+  --color-ink-primary: var(--text-primary);
+  --color-ink-secondary: var(--text-secondary);
+  --color-ink-muted: var(--text-muted);
+
+  --color-brand-purple: var(--accent-purple);
+  --color-brand-lavender: var(--accent-lavender);
+  --color-moss: var(--accent-moss);
+  --color-line-subtle: var(--border-subtle);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* ==========================================================================
+ * THEME VARIABLES: MIDNIGHT LUXURY (DARK) & EDITORIAL IVORY (LIGHT)
+ * ========================================================================== */
+:root,
+[data-theme="dark"] {
+  --bg-base: #0B0D0C;
+  --bg-elevated: #141816;
+  --bg-forest: #10251B;
+  --bg-card: #121714;
+
+  --text-primary: #F2EFE8;
+  --text-secondary: #D8D3C8;
+  --text-muted: #9EA49E;
+
+  --accent-purple: #7652A5;
+  --accent-lavender: #B7A0DA;
+  --accent-moss: #526B55;
+
+  --border-subtle: rgba(242, 239, 232, 0.12);
+  --grid-line: rgba(242, 239, 232, 0.032);
+  --mist-violet: rgba(118, 82, 165, 0.16);
+  --mist-blue: rgba(66, 114, 176, 0.12);
+  --mist-forest: rgba(24, 56, 42, 0.36);
+  --scrim-from: rgba(11, 13, 12, 0.92);
+  --scrim-via: rgba(16, 37, 27, 0.58);
+  --scrim-to: rgba(11, 13, 12, 0.96);
+
+  --hover-border: #B7A0DA;
+  --hover-shadow: 0 26px 68px -14px rgba(118, 82, 165, 0.5), 0 0 24px -4px rgba(183, 160, 218, 0.3);
+  --rest-shadow: 0 20px 50px -22px rgba(0, 0, 0, 0.85);
+}
+
+[data-theme="light"] {
+  --bg-base: #F4F0E8;
+  --bg-elevated: #EAE4D7;
+  --bg-forest: #DFE7E1;
+  --bg-card: #FAF8F3;
+
+  --text-primary: #10251B;
+  --text-secondary: #263E32;
+  --text-muted: #526B55;
+
+  --accent-purple: #6B469B;
+  --accent-lavender: #7652A5;
+  --accent-moss: #3F5A44;
+
+  --border-subtle: rgba(16, 37, 27, 0.14);
+  --grid-line: rgba(16, 37, 27, 0.045);
+  --mist-violet: rgba(118, 82, 165, 0.11);
+  --mist-blue: rgba(66, 114, 176, 0.09);
+  --mist-forest: rgba(82, 107, 85, 0.14);
+  --scrim-from: rgba(244, 240, 232, 0.86);
+  --scrim-via: rgba(223, 231, 225, 0.52);
+  --scrim-to: rgba(244, 240, 232, 0.94);
+
+  --hover-border: #7652A5;
+  --hover-shadow: 0 22px 54px -12px rgba(118, 82, 165, 0.34), 0 0 20px -4px rgba(118, 82, 165, 0.22);
+  --rest-shadow: 0 16px 38px -18px rgba(16, 37, 27, 0.18);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-base);
+  color: var(--text-primary);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  overflow-x: clip;
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+/* Global Fluid Responsive Container — scales smoothly from 360px to 2560px+ */
+.container-fluid-luxury {
+  width: 100%;
+  max-width: min(96vw, 2240px);
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 3vw, 4.5rem);
+}
+
+/* Editorial clamp typography helpers */
+.heading-display {
+  font-size: clamp(2.45rem, 5.4vw, 5.75rem);
+  line-height: 1.03;
+  letter-spacing: -0.022em;
+}
+
+.heading-editorial {
+  font-size: clamp(1.95rem, 4vw, 3.85rem);
+  line-height: 1.08;
+  letter-spacing: -0.016em;
+}
+
+.heading-sub {
+  font-size: clamp(1.4rem, 2.3vw, 2.3rem);
+  line-height: 1.18;
+}
+
+/* Subtle architectural grid background */
+.bg-midnight-grid {
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: clamp(52px, 5vw, 84px) clamp(52px, 5vw, 84px);
+}
+
+/* Reusable Sitewide Premium Violet Image Hover System */
+.violet-card-hover {
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--rest-shadow);
+  transition:
+    border-color 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.violet-card-hover:hover,
+.violet-card-hover:focus-visible,
+.violet-card-hover:focus-within,
+.violet-card-hover:active {
+  border-color: var(--hover-border);
+  box-shadow: var(--hover-shadow);
+}
+
+.violet-card-hover .violet-card-img {
+  transition:
+    transform 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.violet-card-hover:hover .violet-card-img,
+.violet-card-hover:focus-visible .violet-card-img,
+.violet-card-hover:focus-within .violet-card-img,
+.violet-card-hover:active .violet-card-img {
+  transform: scale(1.045);
+  filter: contrast(1.04) saturate(1.03);
+}
+
+/* Atmospheric Purple-Blue & Forest Mist Drift */
+@keyframes fogDriftSlow {
+  0% {
+    transform: translate3d(-4%, 0, 0) scale(1.03);
+    opacity: 0.55;
+  }
+  50% {
+    transform: translate3d(4%, -1.5%, 0) scale(1.07);
+    opacity: 0.85;
+  }
+  100% {
+    transform: translate3d(-4%, 0, 0) scale(1.03);
+    opacity: 0.55;
+  }
+}
+
+.animate-fog-drift {
+  animation: fogDriftSlow 24s ease-in-out infinite;
+}
+
+.animate-fog-drift-reverse {
+  animation: fogDriftSlow 30s ease-in-out infinite reverse;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-fog-drift,
+  .animate-fog-drift-reverse {
+    animation: none !important;
+  }
+  .violet-card-hover,
+  .violet-card-hover .violet-card-img {
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    transform: none !important;
+  }
 }

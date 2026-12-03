@@ -1,0 +1,56 @@
+[
+    {
+        "value":  [
+                      {
+                          "Filename":  "room-cave-suite.jpg",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:CAPPADOCIA_G%C3%B6reme_National_Park_and_the_Rock_Sites._World_Heritage_List._Turkey._Hot_Air_Ballooning_Cappadocia.jpg",
+                          "Artist":  "Feridun F. Alkaya",
+                          "License":  "CC0",
+                          "Width":  6000,
+                          "Height":  3375
+                      },
+                      {
+                          "Filename":  "room-serenity-cottage.jpg",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Canopy_bed_of_Amantaka_Suite_in_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+                          "Artist":  "Basile Morin",
+                          "License":  "CC BY-SA 4.0",
+                          "Width":  5795,
+                          "Height":  4346
+                      },
+                      {
+                          "Filename":  "exp-nature-trail.jpg",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Morning_mist_-_geograph.org.uk_-_1750691.jpg",
+                          "Artist":  "Jonathan Kington",
+                          "License":  "CC BY-SA 2.0",
+                          "Width":  2048,
+                          "Height":  1536
+                      },
+                      {
+                          "Filename":  "exp-dining-spice.jpg",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Thana_fine_dining_interior_-_open_kitchen.jpg",
+                          "Artist":  "Askeja",
+                          "License":  "CC BY-SA 4.0",
+                          "Width":  200,
+                          "Height":  300
+                      },
+                      {
+                          "Filename":  "exp-wellness-bonfire.jpg",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Infinity_mirror,_hand-washing_sink_and_wardrobes_in_the_spa_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+                          "Artist":  "Basile Morin",
+                          "License":  "CC BY-SA 4.0",
+                          "Width":  4024,
+                          "Height":  4024
+                      }
+                  ],
+        "Count":  5
+    },
+    {
+        "Filename":  "wildlife-01.jpg",
+        "Category":  "wildlife",
+        "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Kaziranga_National_Park_Elephant_Rides.jpg",
+        "Artist":  "Suvra Saha",
+        "License":  "CC BY-SA 4.0",
+        "Width":  4272,
+        "Height":  2231
+    }
+]

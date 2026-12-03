@@ -1,0 +1,556 @@
+[
+    {
+        "value":  [
+                      {
+                          "Filename":  "scenery-01.jpg",
+                          "Category":  "scenery",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Duke_Forest_misty_morning_h.jpg",
+                          "Artist":  "Dcrjsr",
+                          "License":  "CC BY 3.0",
+                          "Width":  2560,
+                          "Height":  1600
+                      },
+                      {
+                          "Filename":  "scenery-02.jpg",
+                          "Category":  "scenery",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Misty-forest.jpg",
+                          "Artist":  "Antoloji",
+                          "License":  "CC BY-SA 4.0",
+                          "Width":  4032,
+                          "Height":  3024
+                      },
+                      {
+                          "Filename":  "scenery-03.jpg",
+                          "Category":  "scenery",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Misty_Forest_@_Showa_Kinen_Park_@_Tachikawa_(10606183853).jpg",
+                          "Artist":  "Guilhem Vellut from Annecy, France",
+                          "License":  "CC BY 2.0",
+                          "Width":  3648,
+                          "Height":  2736
+                      },
+                      {
+                          "Filename":  "scenery-04.jpg",
+                          "Category":  "scenery",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Misty_Forest_@_Showa_Kinen_Park_@_Tachikawa_(10606187723).jpg",
+                          "Artist":  "Guilhem Vellut from Annecy, France",
+                          "License":  "CC BY 2.0",
+                          "Width":  3648,
+                          "Height":  2736
+                      },
+                      {
+                          "Filename":  "scenery-05.jpg",
+                          "Category":  "scenery",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Misty_Forest_Schnebelhorn.jpg",
+                          "Artist":  "Jason Conzett",
+                          "License":  "CC BY-SA 4.0",
+                          "Width":  4686,
+                          "Height":  3099
+                      },
+                      {
+                          "Filename":  "scenery-06.jpg",
+                          "Category":  "scenery",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Misty_forest_in_Dilijan.jpg",
+                          "Artist":  "Mar Mkrtchyan",
+                          "License":  "CC0",
+                          "Width":  6000,
+                          "Height":  4000
+                      },
+                      {
+                          "Filename":  "scenery-07.jpg",
+                          "Category":  "scenery",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Earl_Scruggs_and_Lester_Flatt.jpg",
+                          "Artist":  "Unknown author",
+                          "License":  "Public domain",
+                          "Width":  1200,
+                          "Height":  675
+                      },
+                      {
+                          "Filename":  "scenery-08.jpg",
+                          "Category":  "scenery",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Foggy_Morning_on_the_Blue_Mountains_Track_Mar_2019.jpg",
+                          "Artist":  "Andrew Drabarek",
+                          "License":  "CC BY-SA 4.0",
+                          "Width":  5760,
+                          "Height":  3840
+                      },
+                      {
+                          "Filename":  "scenery-09.jpg",
+                          "Category":  "scenery",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Foggy_Mountain_02.jpg",
+                          "Artist":  "Kwameghana(Bright Kwame Ayisi)",
+                          "License":  "CC BY-SA 4.0",
+                          "Width":  6036,
+                          "Height":  4020
+                      },
+                      {
+                          "Filename":  "scenery-10.jpg",
+                          "Category":  "scenery",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Foggy_Rocky_Mountains_(Unsplash).jpg",
+                          "Artist":  "Brandon Glass bglassglass",
+                          "License":  "CC0",
+                          "Width":  3264,
+                          "Height":  2448
+                      },
+                      {
+                          "Filename":  "scenery-11.jpg",
+                          "Category":  "scenery",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Foggy_day_Thung_Salaeng_Luang.jpg",
+                          "Artist":  "BerryJ",
+                          "License":  "CC BY-SA 4.0",
+                          "Width":  7360,
+                          "Height":  4912
+                      },
+                      {
+                          "Filename":  "scenery-12.jpg",
+                          "Category":  "scenery",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Foggy_sunset_view_from_Moos_mountain,_Baden-W%C3%BCrttemberg,_Germany.jpg",
+                          "Artist":  "Thomas  Heins from Friesenheim, Deutschland",
+                          "License":  "CC BY 4.0",
+                          "Width":  6728,
+                          "Height":  4487
+                      },
+                      {
+                          "Filename":  "safari-01.jpg",
+                          "Category":  "safari",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Jeep_Safari_Algarve_-_panoramio.jpg",
+                          "Artist":  "John Duncan",
+                          "License":  "CC BY 3.0",
+                          "Width":  1920,
+                          "Height":  1080
+                      },
+                      {
+                          "Filename":  "safari-02.jpg",
+                          "Category":  "safari",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Jeep_Safari_Kaziranga,_Central_Zone_(Kohara).jpg",
+                          "Artist":  "Rangan Datta Wiki",
+                          "License":  "CC BY-SA 4.0",
+                          "Width":  4737,
+                          "Height":  3137
+                      },
+                      {
+                          "Filename":  "safari-03.jpg",
+                          "Category":  "safari",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Micky_Maus_Safari_Jeep_Modell01.jpg",
+                          "Artist":  "Ulf Heinsohn",
+                          "License":  "CC BY-SA 4.0",
+                          "Width":  4128,
+                          "Height":  3096
+                      },
+                      {
+                          "Filename":  "safari-04.jpg",
+                          "Category":  "safari",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Micky_Maus_Safari_Jeep_Modell04.jpg",
+                          "Artist":  "Ulf Heinsohn",
+                          "License":  "CC BY-SA 4.0",
+                          "Width":  4128,
+                          "Height":  3096
+                      },
+                      {
+                          "Filename":  "safari-05.jpg",
+                          "Category":  "safari",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Micky_Maus_Safari_Jeep_Modell05.jpg",
+                          "Artist":  "Ulf Heinsohn",
+                          "License":  "CC BY-SA 4.0",
+                          "Width":  4128,
+                          "Height":  3096
+                      },
+                      {
+                          "Filename":  "safari-06.jpg",
+                          "Category":  "safari",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:2019_Honda_Ridgeline_RTL-E_Offroad.jpg",
+                          "Artist":  "Jennie Logan",
+                          "License":  "CC BY-SA 4.0",
+                          "Width":  4087,
+                          "Height":  2587
+                      },
+                      {
+                          "Filename":  "safari-07.jpg",
+                          "Category":  "safari",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:December_forest_1_(8254079819).jpg",
+                          "Artist":  "T",
+                          "License":  "CC BY-SA 2.0",
+                          "Width":  5184,
+                          "Height":  3456
+                      },
+                      {
+                          "Filename":  "safari-08.jpg",
+                          "Category":  "safari",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Kamaz_offroad_truck_in_Khimki_Forest_11.jpg",
+                          "Artist":  "Daniel Beilinson",
+                          "License":  "CC BY-SA 2.0",
+                          "Width":  3475,
+                          "Height":  2336
+                      },
+                      {
+                          "Filename":  "wildlife-01.jpg",
+                          "Category":  "wildlife",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Elephas_maximus_(Bandipur).jpg",
+                          "Artist":  "Yathin S Krishnappa",
+                          "License":  "CC BY-SA 3.0",
+                          "Width":  2598,
+                          "Height":  1732
+                      },
+                      {
+                          "Filename":  "wildlife-02.jpg",
+                          "Category":  "wildlife",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Female_Baby_Elephant_Nagarhole_Apr22_D72_23751.jpg",
+                          "Artist":  "This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but please mention me as the author.  I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information.  Please contact me before commercial use.\n\n\n\nPlease do not upload an edited image here without consulting me.  I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.",
+                          "License":  "CC BY-SA 4.0",
+                          "Width":  3355,
+                          "Height":  3355
+                      },
+                      {
+                          "Filename":  "wildlife-03.jpg",
+                          "Category":  "wildlife",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Indian_elephant_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_01.jpg",
+                          "Artist":  "Tisha Mukherjee",
+                          "License":  "CC BY-SA 4.0",
+                          "Width":  5467,
+                          "Height":  3645
+                      },
+                      {
+                          "Filename":  "wildlife-04.jpg",
+                          "Category":  "wildlife",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Indian_elephant_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_02.jpg",
+                          "Artist":  "Tisha Mukherjee",
+                          "License":  "CC BY-SA 4.0",
+                          "Width":  5383,
+                          "Height":  3589
+                      },
+                      {
+                          "Filename":  "wildlife-05.jpg",
+                          "Category":  "wildlife",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Indian_elephant_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_03.jpg",
+                          "Artist":  "Tisha Mukherjee",
+                          "License":  "CC BY-SA 4.0",
+                          "Width":  4942,
+                          "Height":  3295
+                      },
+                      {
+                          "Filename":  "wildlife-06.jpg",
+                          "Category":  "wildlife",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg",
+                          "Artist":  "Giles Laurent",
+                          "License":  "CC BY-SA 4.0",
+                          "Width":  8640,
+                          "Height":  5760
+                      },
+                      {
+                          "Filename":  "wildlife-07.jpg",
+                          "Category":  "wildlife",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Axis_axis_(Nagarhole,_2010).jpg",
+                          "Artist":  "Yathin S Krishnappa",
+                          "License":  "CC BY-SA 3.0",
+                          "Width":  3200,
+                          "Height":  2134
+                      },
+                      {
+                          "Filename":  "wildlife-08.jpg",
+                          "Category":  "wildlife",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Axis_axis_crossing_the_road.JPG",
+                          "Artist":  "Chinmayisk",
+                          "License":  "CC BY-SA 3.0",
+                          "Width":  3110,
+                          "Height":  2074
+                      },
+                      {
+                          "Filename":  "wildlife-09.jpg",
+                          "Category":  "wildlife",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Axis_deer_and_blackbucks_in_ZooParc_de_Beauval_-_452.jpg",
+                          "Artist":  "Another one of my pictures:\n\n\n\nThis photograph was taken by Medium69 (William Crochot) and released under the license stated below. You are free to use it for any purpose as long as you credit the author (William Crochot), the Source (Wikimedia Commons) and the license (CC-BY-SA 4.0) in close relation to the image.\n\n\n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source RAW. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+                          "License":  "CC BY-SA 4.0",
+                          "Width":  4350,
+                          "Height":  2652
+                      },
+                      {
+                          "Filename":  "wildlife-10.jpg",
+                          "Category":  "wildlife",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Chital_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_01.jpg",
+                          "Artist":  "Tisha Mukherjee",
+                          "License":  "CC BY-SA 4.0",
+                          "Width":  5140,
+                          "Height":  3671
+                      },
+                      {
+                          "Filename":  "nightfog-01.jpg",
+                          "Category":  "nightfog",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:A_foggy_night_-_geograph.org.uk_-_6764748.jpg",
+                          "Artist":  "Bob Harvey",
+                          "License":  "CC BY-SA 2.0",
+                          "Width":  4032,
+                          "Height":  3024
+                      },
+                      {
+                          "Filename":  "nightfog-02.jpg",
+                          "Category":  "nightfog",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Flickr_-_paul_bica_-_foggy_night.jpg",
+                          "Artist":  "paul (dex) bica from toronto, canada",
+                          "License":  "CC BY 2.0",
+                          "Width":  2048,
+                          "Height":  1536
+                      },
+                      {
+                          "Filename":  "nightfog-03.jpg",
+                          "Category":  "nightfog",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Foggy_night,_Karaj,_Iran,_(2025)_05.jpg",
+                          "Artist":  "Parsa 2au",
+                          "License":  "CC BY-SA 4.0",
+                          "Width":  3056,
+                          "Height":  3056
+                      },
+                      {
+                          "Filename":  "nightfog-04.jpg",
+                          "Category":  "nightfog",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Foggy_night_in_Ulm_black_white.jpg",
+                          "Artist":  "ThoBel-0043",
+                          "License":  "CC BY-SA 4.0",
+                          "Width":  5184,
+                          "Height":  3888
+                      },
+                      {
+                          "Filename":  "nightfog-05.jpg",
+                          "Category":  "nightfog",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Foggy_sunrise_in_High_Fl%C3%A4ming_Nature_Park1.jpg",
+                          "Artist":  "KARL-SEBASTIAN SCHULTE",
+                          "License":  "CC BY 2.0",
+                          "Width":  5257,
+                          "Height":  3505
+                      },
+                      {
+                          "Filename":  "nightfog-06.jpg",
+                          "Category":  "nightfog",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Campfire_and_sparks_in_Anttoora_1.jpg",
+                          "Artist":  "kallerna",
+                          "License":  "CC BY-SA 3.0",
+                          "Width":  3700,
+                          "Height":  2690
+                      },
+                      {
+                          "Filename":  "nightfog-07.jpg",
+                          "Category":  "nightfog",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Campfire_and_sparks_in_Anttoora_3.jpg",
+                          "Artist":  "kallerna",
+                          "License":  "CC BY-SA 3.0",
+                          "Width":  3600,
+                          "Height":  2400
+                      },
+                      {
+                          "Filename":  "nightfog-08.jpg",
+                          "Category":  "nightfog",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Campfire_and_sparks_in_Anttoora_4.jpg",
+                          "Artist":  "kallerna",
+                          "License":  "CC BY-SA 3.0",
+                          "Width":  3000,
+                          "Height":  2000
+                      },
+                      {
+                          "Filename":  "nightfog-09.jpg",
+                          "Category":  "nightfog",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Campfire_at_Bramble_Bield.jpg",
+                          "Artist":  "Alasdair",
+                          "License":  "CC BY 2.0",
+                          "Width":  5472,
+                          "Height":  3648
+                      },
+                      {
+                          "Filename":  "nightfog-10.jpg",
+                          "Category":  "nightfog",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Campfire_at_night.jpg",
+                          "Artist":  "Lazarus000",
+                          "License":  "CC BY-SA 4.0",
+                          "Width":  3968,
+                          "Height":  2232
+                      },
+                      {
+                          "Filename":  "food-01.jpg",
+                          "Category":  "food",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Brined_mango_Kerala_cuisine_0001.jpg",
+                          "Artist":  "Manoje.john",
+                          "License":  "CC BY-SA 4.0",
+                          "Width":  2592,
+                          "Height":  1944
+                      },
+                      {
+                          "Filename":  "food-02.jpg",
+                          "Category":  "food",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Kerala_Sadhya_(%E0%B4%95%E0%B5%87%E0%B4%B0%E0%B4%B3_%E0%B4%B8%E0%B4%A6%E0%B5%8D%E0%B4%AF_).jpg",
+                          "Artist":  "Manukrishnan80",
+                          "License":  "CC BY-SA 4.0",
+                          "Width":  4096,
+                          "Height":  3072
+                      },
+                      {
+                          "Filename":  "food-03.jpg",
+                          "Category":  "food",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Kerala_Sadya_Feast.jpg",
+                          "Artist":  "athulvis",
+                          "License":  "CC BY-SA 4.0",
+                          "Width":  4000,
+                          "Height":  3000
+                      },
+                      {
+                          "Filename":  "food-04.jpg",
+                          "Category":  "food",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Kerala_Salad.jpg",
+                          "Artist":  "Anish KG",
+                          "License":  "CC BY-SA 4.0",
+                          "Width":  5184,
+                          "Height":  3456
+                      },
+                      {
+                          "Filename":  "food-05.jpg",
+                          "Category":  "food",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Kerala_banana_chips_Upperi_varuthath.jpg",
+                          "Artist":  "Ramesh NG",
+                          "License":  "CC BY-SA 2.0",
+                          "Width":  2048,
+                          "Height":  1536
+                      },
+                      {
+                          "Filename":  "food-06.jpg",
+                          "Category":  "food",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Kerala_food_onam.jpg",
+                          "Artist":  "Amjithps",
+                          "License":  "CC BY-SA 4.0",
+                          "Width":  4032,
+                          "Height":  3024
+                      },
+                      {
+                          "Filename":  "food-07.jpg",
+                          "Category":  "food",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Common_Indian_household_spices_in_a_bowl.jpg",
+                          "Artist":  "No machine-readable author provided. Pamri assumed (based on copyright claims).",
+                          "License":  "Public domain",
+                          "Width":  1426,
+                          "Height":  1219
+                      },
+                      {
+                          "Filename":  "food-08.jpg",
+                          "Category":  "food",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Darjeeling,_India,_Indian_spices,_seeds_and_nuts.jpg",
+                          "Artist":  "Vyacheslav Argenberg",
+                          "License":  "CC BY 4.0",
+                          "Width":  4032,
+                          "Height":  2688
+                      },
+                      {
+                          "Filename":  "food-09.jpg",
+                          "Category":  "food",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Indian_Spices.jpg",
+                          "Artist":  "Joe mon bkk",
+                          "License":  "CC BY-SA 4.0",
+                          "Width":  1200,
+                          "Height":  762
+                      },
+                      {
+                          "Filename":  "food-10.jpg",
+                          "Category":  "food",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Indian_Spices_(49696133942).jpg",
+                          "Artist":  "Ajay Suresh from New York, NY, USA",
+                          "License":  "CC BY 2.0",
+                          "Width":  5184,
+                          "Height":  3888
+                      },
+                      {
+                          "Filename":  "food-11.jpg",
+                          "Category":  "food",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Indian_Spices_Cropped.jpg",
+                          "Artist":  "Joe mon bkk",
+                          "License":  "CC BY-SA 4.0",
+                          "Width":  1132,
+                          "Height":  674
+                      },
+                      {
+                          "Filename":  "food-12.jpg",
+                          "Category":  "food",
+                          "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Indian_spices,palayam_market,thiruvananthapuram,kerala.jpg",
+                          "Artist":  "Indurema",
+                          "License":  "CC BY-SA 4.0",
+                          "Width":  4160,
+                          "Height":  2340
+                      }
+                  ],
+        "Count":  52
+    },
+    {
+        "Filename":  "room-cave-suite.jpg",
+        "Category":  "replacement",
+        "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Mammoth_Cave_Hotel_Interior_Lobby_Looking_to_Parking_Lot_(439e5575-fea8-41ed-97e1-c7e0aae44fe0).JPG",
+        "Artist":  "NPS Photo",
+        "License":  "Public domain",
+        "Width":  6960,
+        "Height":  4640
+    },
+    {
+        "Filename":  "nightfog-02.jpg",
+        "Category":  "replacement",
+        "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Bright_Light_Trees.jpg",
+        "Artist":  "WI-Photos",
+        "License":  "CC0",
+        "Width":  5184,
+        "Height":  3456
+    },
+    {
+        "Filename":  "nightfog-03.jpg",
+        "Category":  "replacement",
+        "SourceUrl":  "https://commons.wikimedia.org/wiki/File:A_misty_night_at_Brockenhurst_station_-_geograph.org.uk_-_7882683.jpg",
+        "Artist":  "Malc McDonald",
+        "License":  "CC BY-SA 2.0",
+        "Width":  1024,
+        "Height":  768
+    },
+    {
+        "Filename":  "safari-03.jpg",
+        "Category":  "replacement",
+        "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Jeep_Safari_@_Wayanad_Wildlife_Sanctuary,_Muthanga_Range_-_panoramio.jpg",
+        "Artist":  "Jaseem Hamza",
+        "License":  "CC BY 3.0",
+        "Width":  1299,
+        "Height":  730
+    },
+    {
+        "Filename":  "safari-04.jpg",
+        "Category":  "replacement",
+        "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Land_Rover_Lion_Luey_Roars_into_Safari_Northampton_(7527091172).jpg",
+        "Artist":  "Land Rover MENA",
+        "License":  "CC BY 2.0",
+        "Width":  960,
+        "Height":  640
+    },
+    {
+        "Filename":  "safari-05.jpg",
+        "Category":  "replacement",
+        "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Dirt_road_in_the_New_Forest_at_Minstead,_Hampshire_-_(geograph_2714308).jpg",
+        "Artist":  "Mike Smith",
+        "License":  "CC BY-SA 2.0",
+        "Width":  1024,
+        "Height":  768
+    },
+    {
+        "Filename":  "safari-08.jpg",
+        "Category":  "replacement",
+        "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Builders_Plate_Boat_Elephant_Kabini_Apr22_R16_05966.jpg",
+        "Artist":  "This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but please mention me as the author.  I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information.  Please contact me before commercial use.\n\n\n\nPlease do not upload an edited image here without consulting me.  I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.",
+        "License":  "CC BY-SA 4.0",
+        "Width":  4476,
+        "Height":  2984
+    },
+    {
+        "Filename":  "scenery-07.jpg",
+        "Category":  "replacement",
+        "SourceUrl":  "https://commons.wikimedia.org/wiki/File:Kodaikanal_Bush_Frog_the_metallic_jewel_hidden_within_the_sacred_mist_of_the_Western_Ghats_01.jpg",
+        "Artist":  "Shiv\u0027s fotografia",
+        "License":  "CC BY-SA 4.0",
+        "Width":  5568,
+        "Height":  3712
+    },
+    {
+        "Filename":  "food-10.jpg",
+        "Category":  "replacement",
+        "SourceUrl":  "https://commons.wikimedia.org/wiki/File:2006_Sadhya_Onam_traditional_vegetarian_meal,_Kerala_India.jpg",
+        "Artist":  "Appu Shaji",
+        "License":  "CC BY-SA 2.0",
+        "Width":  2048,
+        "Height":  1360
+    }
+]
