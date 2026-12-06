@@ -2,44 +2,47 @@
 
 import React, { useRef, useState, useEffect } from "react";
 import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
-import { Sparkles, EyeOff, Eye, Radio } from "lucide-react";
+import { Sparkles, EyeOff, Eye, Radio, AlertCircle } from "lucide-react";
 import { CINEMATIC_EASE, LUXURY_EASE } from "@/lib/motion";
+import { useVoiceConcierge } from "@/components/concierge/VoiceProviderContext";
 
-/**
- * Future Beyond Presence SDK Integration Contract.
- * Connect WebRTC/LiveKit video track attachment to `videoMountRef`
- * and bind lifecycle callbacks when integrating Beyond Presence.
- */
-export interface BeyondPresenceIntegrationProps {
-  sessionId?: string;
-  onStreamReady?: (mountEl: HTMLDivElement | null) => void;
-}
-
-interface ConciergeAvatarPanelProps extends BeyondPresenceIntegrationProps {
-  onClose?: () => void;
-}
-
-export function ConciergeAvatarPanel({
-  onStreamReady,
-}: ConciergeAvatarPanelProps) {
-  const videoMountRef = useRef<HTMLDivElement>(null);
+export function ConciergeAvatarPanel() {
+  const { state, avatarVideoTrack } = useVoiceConcierge();
+  const videoElRef = useRef<HTMLVideoElement>(null);
   const [introducing, setIntroducing] = useState(true);
   const [collapsedMobile, setCollapsedMobile] = useState(false);
   const shouldReduceMotion = useReducedMotion();
 
-  // Trigger WOW / Hype intro reveal sequence on mount, then settle into idle stage
   useEffect(() => {
     if (shouldReduceMotion) return;
     const timer = setTimeout(() => setIntroducing(false), 1500);
     return () => clearTimeout(timer);
   }, [shouldReduceMotion]);
 
-  const showIntro = introducing && !shouldReduceMotion;
-
-  // Expose isolated mount container ref for future Beyond Presence SDK
+  // Attach live Beyond Presence WebRTC video track when subscribed via LiveKit
   useEffect(() => {
-    onStreamReady?.(videoMountRef.current);
-  }, [onStreamReady]);
+    const videoEl = videoElRef.current;
+    if (!videoEl) return;
+
+    if (avatarVideoTrack) {
+      const stream = new MediaStream([avatarVideoTrack]);
+      videoEl.srcObject = stream;
+      void videoEl.play().catch(() => {
+        // Autoplay policy fallback handled silently
+      });
+    } else {
+      videoEl.srcObject = null;
+    }
+
+    return () => {
+      if (videoEl) {
+        videoEl.srcObject = null;
+      }
+    };
+  }, [avatarVideoTrack]);
+
+  const showIntro = introducing && !shouldReduceMotion;
+  const hasLiveVideo = Boolean(avatarVideoTrack);
 
   return (
     <motion.div
@@ -47,7 +50,7 @@ export function ConciergeAvatarPanel({
       animate={{ opacity: 1, scale: 1, y: 0 }}
       exit={shouldReduceMotion ? { opacity: 0 } : { opacity: 0, scale: 0.96, y: 12 }}
       transition={{ duration: 0.65, ease: CINEMATIC_EASE }}
-      className="violet-card-hover relative flex flex-col justify-between overflow-hidden rounded-sm bg-surface-card p-5 sm:p-6 backdrop-blur-xl"
+      className="violet-card-hover relative flex h-full flex-col justify-between overflow-hidden rounded-sm bg-surface-card p-5 sm:p-6 backdrop-blur-xl"
     >
       {/* Ambient Violet & Forest Illumination */}
       <div
@@ -63,7 +66,13 @@ export function ConciergeAvatarPanel({
       <div className="relative z-20 flex items-center justify-between gap-3">
         <div className="inline-flex items-center gap-2 rounded-full border border-brand-lavender/35 bg-surface-elevated/80 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.2em] text-brand-lavender">
           <Radio className="h-3 w-3 animate-pulse" />
-          <span>Avatar Experience</span>
+          <span>
+            {hasLiveVideo
+              ? "Beyond Presence Live"
+              : state.avatarStatus === "connecting"
+              ? "Connecting Avatar..."
+              : "Avatar Experience"}
+          </span>
         </div>
 
         <button
@@ -86,17 +95,27 @@ export function ConciergeAvatarPanel({
         </button>
       </div>
 
-      {/* Avatar Presentation Stage (Collapsible on Mobile) */}
+      {/* Avatar Presentation Stage */}
       <div
         className={`relative z-10 mt-5 transition-all duration-300 ${
           collapsedMobile ? "hidden md:block" : "block"
         }`}
       >
         <div
-          ref={videoMountRef}
           data-beyond-presence-mount="true"
-          className="relative flex aspect-[4/5] max-h-[420px] w-full flex-col items-center justify-center overflow-hidden rounded-sm border border-brand-lavender/30 bg-surface-base/75"
+          className="relative flex aspect-[4/5] max-h-[min(42dvh,380px)] w-full flex-col items-center justify-center overflow-hidden rounded-sm border border-brand-lavender/30 bg-surface-base/75"
         >
+          {/* Live Beyond Presence Video Element */}
+          <video
+            ref={videoElRef}
+            autoPlay
+            playsInline
+            muted={false}
+            className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-500 ${
+              hasLiveVideo ? "opacity-100 z-10" : "opacity-0 pointer-events-none"
+            }`}
+          />
+
           {/* WOW Intro Sequence Overlay (1.5s) */}
           <AnimatePresence>
             {showIntro && (
@@ -106,14 +125,12 @@ export function ConciergeAvatarPanel({
                 transition={{ duration: 0.65, ease: CINEMATIC_EASE }}
                 className="pointer-events-none absolute inset-0 z-30 flex flex-col items-center justify-center bg-surface-base/90 backdrop-blur-md"
               >
-                {/* Expanding Orbital Ring */}
                 <motion.div
                   initial={{ scale: 0.4, opacity: 0 }}
                   animate={{ scale: [0.4, 1.35, 1.6], opacity: [0, 0.9, 0] }}
                   transition={{ duration: 1.35, ease: LUXURY_EASE }}
                   className="absolute h-44 w-44 rounded-full border border-brand-lavender"
                 />
-                {/* Vertical Holographic Light Sweep */}
                 <motion.div
                   initial={{ y: "-100%" }}
                   animate={{ y: "180%" }}
@@ -132,60 +149,38 @@ export function ConciergeAvatarPanel({
             )}
           </AnimatePresence>
 
-          {/* Subtle Idle Visualizer & Future Video Stream Placeholder */}
-          <div className="relative flex flex-col items-center justify-center px-6 text-center space-y-5">
-            <div className="relative flex h-32 w-32 items-center justify-center">
-              {!shouldReduceMotion && (
-                <>
+          {/* Boundary / Status View when video track is not yet streaming */}
+          {!hasLiveVideo && (
+            <div className="relative flex flex-col items-center justify-center px-6 text-center space-y-4">
+              <div className="relative flex h-24 w-24 items-center justify-center">
+                {!shouldReduceMotion && (
                   <motion.span
-                    animate={{ scale: [1, 1.18, 1], opacity: [0.35, 0.12, 0.35] }}
-                    transition={{ duration: 3.6, repeat: Infinity, ease: "easeInOut" }}
+                    animate={{ scale: [1, 1.16, 1], opacity: [0.35, 0.12, 0.35] }}
+                    transition={{ duration: 3.4, repeat: Infinity, ease: "easeInOut" }}
                     className="absolute inset-0 rounded-full border border-brand-lavender/45"
                   />
-                  <motion.span
-                    animate={{ scale: [1.08, 0.95, 1.08], opacity: [0.25, 0.55, 0.25] }}
-                    transition={{ duration: 2.8, repeat: Infinity, ease: "easeInOut" }}
-                    className="absolute inset-3 rounded-full bg-brand-purple/20 blur-md"
-                  />
-                </>
-              )}
+                )}
+                <div className="relative flex h-16 w-16 items-center justify-center rounded-full border border-brand-lavender/60 bg-surface-elevated shadow-[0_0_28px_rgba(118,82,165,0.4)]">
+                  {state.avatarError ? (
+                    <AlertCircle className="h-6 w-6 text-amber-400" />
+                  ) : (
+                    <Sparkles className="h-6 w-6 text-brand-lavender" />
+                  )}
+                </div>
+              </div>
 
-              <div className="relative flex h-20 w-20 items-center justify-center rounded-full border border-brand-lavender/60 bg-surface-elevated shadow-[0_0_32px_rgba(118,82,165,0.45)]">
-                <Sparkles className="h-7 w-7 text-brand-lavender" />
+              <div className="space-y-2 max-w-xs">
+                <p className="font-serif text-xl text-ink-primary">
+                  Beyond Presence Stage
+                </p>
+                <p className="text-xs leading-relaxed text-ink-muted">
+                  {state.avatarError
+                    ? state.avatarError
+                    : "Start a LiveKit voice call to attach the Beyond Presence avatar video stream."}
+                </p>
               </div>
             </div>
-
-            <div className="space-y-2 max-w-xs">
-              <p className="font-serif text-2xl text-ink-primary">
-                Virtual Receptionist Stage
-              </p>
-              <p className="text-xs leading-relaxed text-ink-muted">
-                Frontend presentation frame prepared for future Beyond Presence
-                real-time video streaming.
-              </p>
-            </div>
-
-            {/* Subtle Ambient Audio Bars */}
-            <div className="flex items-end gap-1.5 h-6" aria-hidden="true">
-              {[0.4, 0.85, 0.6, 1, 0.55, 0.75, 0.4].map((h, i) => (
-                <motion.span
-                  key={i}
-                  animate={
-                    shouldReduceMotion
-                      ? undefined
-                      : { scaleY: [h, 0.3, Math.min(h + 0.2, 1), h] }
-                  }
-                  transition={{
-                    duration: 1.6 + i * 0.15,
-                    repeat: Infinity,
-                    ease: "easeInOut",
-                  }}
-                  style={{ height: "100%", originY: 1 }}
-                  className="w-1 rounded-full bg-gradient-to-t from-brand-purple to-brand-lavender/80"
-                />
-              ))}
-            </div>
-          </div>
+          )}
         </div>
       </div>
 
@@ -195,8 +190,14 @@ export function ConciergeAvatarPanel({
           collapsedMobile ? "hidden md:flex" : "flex"
         }`}
       >
-        <span>Beyond Presence Ready</span>
-        <span className="text-brand-lavender">Frontend Preview</span>
+        <span>Beyond Presence Layer</span>
+        <span className="text-brand-lavender">
+          {hasLiveVideo
+            ? "Stream Active"
+            : state.availability.beyondPresence
+            ? "Configured"
+            : "Setup Required"}
+        </span>
       </div>
     </motion.div>
   );

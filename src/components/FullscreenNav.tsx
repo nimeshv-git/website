@@ -41,8 +41,15 @@ const NAV_ITEMS = [
     preview: "/images/intro-plantation-landscape.jpg",
   },
   {
-    href: "/contact",
+    href: "/settings",
     number: "04",
+    label: "Settings",
+    subtitle: "Voice Provider Selection (Vapi / LiveKit)",
+    preview: "/images/room-serenity-cottage.jpg",
+  },
+  {
+    href: "/contact",
+    number: "05",
     label: "Contact",
     subtitle: "Plan Your Escape · 10xDS Verified Corporate Desk",
     preview: "/images/exp-nature-trail.jpg",
@@ -195,7 +202,7 @@ export function FullscreenNav({ isOpen, onClose }: FullscreenNavProps) {
                     className="group flex items-baseline gap-5 py-2 text-left focus-visible:outline-none"
                   >
                     <span className="font-sans text-xs tracking-[0.2em] text-brand-lavender/80 transition-colors group-hover:text-brand-lavender">
-                      05
+                      06
                     </span>
                     <div className="space-y-1">
                       <div className="flex items-center gap-3">

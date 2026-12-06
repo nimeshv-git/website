@@ -82,6 +82,15 @@ export function Footer() {
               </li>
               <li>
                 <Link
+                  href="/settings"
+                  className="group relative inline-block text-ink-secondary transition-colors hover:text-ink-primary focus-visible:outline-none"
+                >
+                  <span>Voice Settings</span>
+                  <span className="block h-px w-0 bg-brand-lavender transition-all duration-300 group-hover:w-full" />
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/contact"
                   className="group relative inline-block text-ink-secondary transition-colors hover:text-ink-primary focus-visible:outline-none"
                 >

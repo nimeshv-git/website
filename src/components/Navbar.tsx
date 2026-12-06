@@ -15,6 +15,7 @@ const NAV_LINKS = [
   { href: "/", label: "Home" },
   { href: "/accommodations", label: "Accommodations" },
   { href: "/products", label: "10xDS Products" },
+  { href: "/settings", label: "Settings" },
   { href: "/contact", label: "Contact" },
 ];
 

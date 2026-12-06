@@ -8,6 +8,7 @@ import { NavigationProgressBar } from "@/components/NavigationProgressBar";
 import { WinterSnowfall } from "@/components/WinterSnowfall";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import { VioletCursorCubes } from "@/components/VioletCursorCubes";
+import { VoiceProviderProvider } from "@/components/concierge/VoiceProviderContext";
 import { FloatingAIConcierge } from "@/components/concierge/FloatingAIConcierge";
 
 const serif = Cormorant_Garamond({
@@ -65,15 +66,17 @@ export default function RootLayout({
       </head>
       <body className="min-h-screen bg-surface-base font-sans text-ink-primary antialiased selection:bg-brand-purple selection:text-[#F2EFE8]">
         <ThemeProvider>
-          <MotionProvider>
-            <VioletCursorCubes />
-            <WinterSnowfall />
-            <NavigationProgressBar />
-            <Navbar />
-            <main>{children}</main>
-            <Footer />
-            <FloatingAIConcierge />
-          </MotionProvider>
+          <VoiceProviderProvider>
+            <MotionProvider>
+              <VioletCursorCubes />
+              <WinterSnowfall />
+              <NavigationProgressBar />
+              <Navbar />
+              <main>{children}</main>
+              <Footer />
+              <FloatingAIConcierge />
+            </MotionProvider>
+          </VoiceProviderProvider>
         </ThemeProvider>
       </body>
     </html>
