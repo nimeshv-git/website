@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
   <defs>
     <linearGradient id="g" x1="0%" y1="100%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7652A5" />
-      <stop offset="60%" stop-color="#B7A0DA" />
-      <stop offset="100%" stop-color="#526B55" />
+      <stop offset="0%" stop-color="#C98A35" />
+      <stop offset="60%" stop-color="#E5B45B" />
+      <stop offset="100%" stop-color="#304B3A" />
     </linearGradient>
   </defs>
-  <rect width="64" height="64" rx="14" fill="#0B0D0C" />
-  <rect x="1.5" y="1.5" width="61" height="61" rx="12.5" fill="none" stroke="#7652A5" stroke-opacity="0.45" stroke-width="1.5" />
-  <text x="32" y="37" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="25" fill="#F2EFE8" letter-spacing="-1">10x</text>
+  <rect width="64" height="64" rx="14" fill="#101915" />
+  <rect x="1.5" y="1.5" width="61" height="61" rx="12.5" fill="none" stroke="#E5B45B" stroke-opacity="0.45" stroke-width="1.5" />
+  <text x="32" y="37" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="25" fill="#F5F0E5" letter-spacing="-1">10x</text>
   <path d="M 10 47 C 20 52, 27 38, 36 44 C 44 49, 50 47, 55 42" fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="round" />
 </svg>

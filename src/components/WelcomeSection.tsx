@@ -163,7 +163,7 @@ export function WelcomeSection() {
             >
               <div className="max-w-4xl text-center space-y-4 sm:space-y-6">
                 <p className="text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.26em] text-brand-lavender">
-                  Vandanmedu · Idukki, Kerala · 1,100m Highlands (Demo)
+                  Vandanmedu · Idukki, Kerala · 1,100m Highlands
                 </p>
                 <h2 className="heading-editorial font-serif text-ink-primary">
                   Where Winter Mist{" "}
@@ -181,7 +181,7 @@ export function WelcomeSection() {
             {/* Coordinated Element: Animated Editorial Progress Line & Location Coordinates */}
             <div className="pointer-events-none absolute bottom-5 sm:bottom-8 left-6 right-6 sm:left-12 sm:right-12 z-20 flex items-center gap-4">
               <span className="text-[9px] sm:text-[10px] font-semibold uppercase tracking-[0.22em] text-brand-lavender whitespace-nowrap">
-                9.74° N · 77.15° E (Demo)
+                9.74° N · 77.15° E
               </span>
               <div className="relative h-[1.5px] flex-1 overflow-hidden bg-line-subtle">
                 <motion.div
@@ -287,7 +287,7 @@ export function WelcomeSection() {
                       </h3>
                       <p className="text-xs font-semibold uppercase tracking-[0.16em] text-moss">
                         {room.rate}{" "}
-                        <span className="font-normal text-ink-muted">(Demo)</span>
+                       
                       </p>
                       <p className="line-clamp-2 text-xs leading-relaxed text-ink-secondary">
                         {room.description}

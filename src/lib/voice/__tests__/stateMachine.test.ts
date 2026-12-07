@@ -48,7 +48,7 @@ describe("Voice Provider State Machine", () => {
         isFinal: true,
       },
     });
-    assert.equal(state.messages.length, 2);
+    assert.equal(state.messages.length, 1);
     assert.equal(isProviderSwitchAllowed(state), true);
 
     state = voiceReducer(state, {
@@ -58,7 +58,7 @@ describe("Voice Provider State Machine", () => {
     assert.equal(state.selectedProvider, "livekit");
     assert.equal(state.activeProvider, null);
     assert.equal(state.switchBlockedReason, null);
-    assert.equal(state.messages.length, 1);
+    assert.equal(state.messages.length, 0);
   });
 
   it("blocks provider switching during active or connecting voice session", () => {
@@ -315,5 +315,33 @@ describe("Voice Provider State Machine", () => {
     assert.equal(state.conversationStatus, "idle");
     assert.equal(state.messages.length, initialMsgCount);
     assert.equal(state.isMuted, false);
+  });
+
+  it("resets conversation history and session state while preserving selected provider", () => {
+    let state = voiceReducer(createInitialVoiceState(), {
+      type: "SET_AVAILABILITY",
+      availability: BOTH_AVAILABLE,
+      persistedPreference: "livekit",
+    });
+    state = voiceReducer(state, {
+      type: "SESSION_STARTING",
+      provider: "livekit",
+      epoch: 1,
+    });
+    state = voiceReducer(state, {
+      type: "TRANSCRIPT_RECEIVED",
+      epoch: 1,
+      timestamp: 500,
+      message: { id: "u1", role: "user", text: "Hello", isFinal: true },
+    });
+    assert.equal(state.messages.length, 1);
+
+    state = voiceReducer(state, { type: "RESET_CONVERSATION", epoch: 2 });
+    assert.equal(state.messages.length, 0);
+    assert.equal(state.selectedProvider, "livekit");
+    assert.equal(state.activeProvider, null);
+    assert.equal(state.connectionStatus, "idle");
+    assert.equal(state.conversationStatus, "idle");
+    assert.equal(state.sessionEpoch, 2);
   });
 });

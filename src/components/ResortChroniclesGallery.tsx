@@ -19,7 +19,7 @@ export function ResortChroniclesGallery() {
             <ScrollReveal variant="fadeUp" className="space-y-6">
               <div className="violet-card-hover group relative aspect-[16/10] w-full overflow-hidden rounded-sm bg-surface-card">
                 <Image
-                  src="/images/safari-03.jpg"
+                  src="/images/Gemini_Generated_Image_xs5xgcxs5xgcxs5x (1).png"
                   alt="Jeep safari and misty forest nature trails"
                   fill
                   sizes="(max-width: 1024px) 100vw, 33vw"
@@ -47,7 +47,7 @@ export function ResortChroniclesGallery() {
             <ScrollReveal variant="fadeUp" delay={0.1} className="space-y-6">
               <div className="violet-card-hover group relative aspect-[16/10] w-full overflow-hidden rounded-sm bg-surface-card">
                 <Image
-                  src="/images/food-02.jpg"
+                  src="/images/Gemini_Generated_Image_gt91dugt91dugt91.png"
                   alt="Regional flavours and dining at The Spice Table"
                   fill
                   sizes="(max-width: 1024px) 100vw, 33vw"

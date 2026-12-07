@@ -11,14 +11,6 @@ import type {
 export const SWITCH_LOCKED_MESSAGE =
   "Finish the current conversation and close the active avatar session before switching providers.";
 
-export const WELCOME_MESSAGE: NormalizedTranscriptMessage = {
-  id: "welcome-concierge",
-  role: "assistant",
-  text: "Welcome to Carmelia Haven at 10xResort.Ai. Choose Vapi or LiveKit in Settings and start a voice conversation whenever you are ready.",
-  isFinal: true,
-  timestamp: 0,
-};
-
 export function resolveDefaultProvider(
   availability: ProviderAvailability
 ): VoiceProviderId {
@@ -50,7 +42,7 @@ export function createInitialVoiceState(
     error: null,
     switchBlockedReason: null,
     sessionEpoch: 0,
-    messages: [WELCOME_MESSAGE],
+    messages: [],
   };
 }
 
@@ -96,7 +88,8 @@ export type VoiceAction =
   | { type: "SESSION_ENDED"; epoch: number }
   | { type: "SET_AVATAR_ENABLED"; enabled: boolean }
   | { type: "SET_AVATAR_STATUS"; status: AvatarLifecycle; error?: string | null }
-  | { type: "CLEAR_ERROR" };
+  | { type: "CLEAR_ERROR" }
+  | { type: "RESET_CONVERSATION"; epoch: number };
 
 export function voiceReducer(state: VoiceState, action: VoiceAction): VoiceState {
   switch (action.type) {
@@ -141,7 +134,7 @@ export function voiceReducer(state: VoiceState, action: VoiceAction): VoiceState
         selectedProvider: action.provider,
         switchBlockedReason: null,
         error: null,
-        messages: isSwitching ? [WELCOME_MESSAGE] : state.messages,
+        messages: isSwitching ? [] : state.messages,
       };
     }
 
@@ -297,6 +290,19 @@ export function voiceReducer(state: VoiceState, action: VoiceAction): VoiceState
         avatarError: null,
         connectionStatus:
           state.connectionStatus === "error" ? "idle" : state.connectionStatus,
+      };
+
+    case "RESET_CONVERSATION":
+      return {
+        ...state,
+        activeProvider: null,
+        connectionStatus: "idle",
+        conversationStatus: "idle",
+        isMuted: false,
+        error: null,
+        switchBlockedReason: null,
+        sessionEpoch: action.epoch,
+        messages: [],
       };
 
     default:

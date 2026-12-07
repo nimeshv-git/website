@@ -24,7 +24,7 @@ const WALL_CARDS: WallCard[] = [
     id: "ac-1",
     src: "/images/jungle-view-treehuts.jpg",
     title: "Mistwood Canopy Treehouse",
-    subtitle: "650 sq. ft. · ₹16,500 / night (Demo)",
+    subtitle: "650 sq. ft. · ₹16,500 / night",
     roomSlug: "mistwood-canopy-treehouse",
     w: 360,
     h: 250,
@@ -34,7 +34,7 @@ const WALL_CARDS: WallCard[] = [
     id: "ac-2",
     src: "/images/room-pool-villa.jpg",
     title: "Azure Private Pool Villa",
-    subtitle: "1,000 sq. ft. · ₹22,500 / night (Demo)",
+    subtitle: "1,000 sq. ft. · ₹22,500 / night",
     roomSlug: "azure-private-pool-villa",
     w: 320,
     h: 290,
@@ -44,7 +44,7 @@ const WALL_CARDS: WallCard[] = [
     id: "ac-3",
     src: "/images/room-heritage-villa.jpg",
     title: "Spicewood Heritage Villa",
-    subtitle: "850 sq. ft. · ₹14,500 / night (Demo)",
+    subtitle: "850 sq. ft. · ₹14,500 / night",
     roomSlug: "spicewood-heritage-villa",
     w: 380,
     h: 245,
@@ -52,9 +52,9 @@ const WALL_CARDS: WallCard[] = [
   },
   {
     id: "ac-4",
-    src: "/images/room-cave-suite.jpg",
+    src: "/images/Gemini_Generated_Image_elg7felg7felg7fe (1).png",
     title: "TerraStone Cave Suite",
-    subtitle: "720 sq. ft. · ₹12,900 / night (Demo)",
+    subtitle: "720 sq. ft. · ₹12,900 / night",
     roomSlug: "terrastone-cave-suite",
     w: 310,
     h: 260,
@@ -64,7 +64,7 @@ const WALL_CARDS: WallCard[] = [
     id: "ac-5",
     src: "/images/room-serenity-cottage.jpg",
     title: "Highland Serenity Cottage",
-    subtitle: "550 sq. ft. · ₹10,500 / night (Demo)",
+    subtitle: "550 sq. ft. · ₹10,500 / night",
     roomSlug: "highland-serenity-cottage",
     w: 340,
     h: 240,
@@ -90,7 +90,7 @@ const WALL_CARDS: WallCard[] = [
   },
   {
     id: "ac-8",
-    src: "/images/exp-nature-trail.jpg",
+    src: "/images/Gemini_Generated_Image_xs5xgcxs5xgcxs5x (4).png",
     title: "Dawn Woodland Trails",
     subtitle: "Guided Forest Walks",
     w: 330,
@@ -108,7 +108,7 @@ const WALL_CARDS: WallCard[] = [
   },
   {
     id: "ac-10",
-    src: "/images/exp-dining-spice.jpg",
+    src: "/images/Gemini_Generated_Image_gt91dugt91dugt91.png",
     title: "The Spice Table",
     subtitle: "Evening Culinary Hearth",
     w: 340,
@@ -317,8 +317,8 @@ export function AccommodationsHero() {
                 {ACCOMMODATIONS_INTRO.intro}
               </p>
               <div className="rounded-sm border border-brand-purple/35 bg-surface-elevated/80 px-4 py-2.5 text-xs leading-relaxed text-ink-secondary backdrop-blur-sm">
-                <strong className="text-brand-lavender">Demo Notice:</strong>{" "}
-                {RESORT_BRAND.demoDisclaimer}
+                <strong className="text-brand-lavender">Sanctuary Note:</strong>{" "}
+                {RESORT_BRAND.story}
               </div>
             </div>
           </div>
@@ -459,7 +459,7 @@ export function AccommodationsHero() {
                   <a
                     href={`#${lightboxCard.roomSlug}`}
                     onClick={() => setLightboxCard(null)}
-                    className="inline-flex items-center gap-2 rounded-full bg-brand-purple px-5 py-2.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#F2EFE8] transition-colors hover:bg-brand-lavender hover:text-[#0B0D0C]"
+                    className="inline-flex items-center gap-2 rounded-full bg-brand-purple px-5 py-2.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#101915] transition-colors hover:bg-brand-lavender hover:text-[#101915]"
                   >
                     <span>View Suite Details</span>
                     <ArrowDown className="h-3.5 w-3.5" />

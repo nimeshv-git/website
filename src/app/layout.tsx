@@ -27,9 +27,9 @@ const sans = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "10xResort.Ai | Midnight Sanctuary in Misty Highlands (Demo)",
+  title: "10xResort.Ai | Midnight Sanctuary in Misty Highlands",
   description:
-    "Discover a tranquil misty forest sanctuary in Vandanmedu, Idukki, Kerala. Demo luxury resort experience powered by 10xDS.",
+    "Discover a tranquil misty forest sanctuary in Vandanmedu, Idukki, Kerala. Luxury resort experience powered by 10xDS.",
 };
 
 const THEME_INIT_SCRIPT = `
@@ -64,7 +64,7 @@ export default function RootLayout({
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
       </head>
-      <body className="min-h-screen bg-surface-base font-sans text-ink-primary antialiased selection:bg-brand-purple selection:text-[#F2EFE8]">
+      <body className="min-h-screen bg-surface-base font-sans text-ink-primary antialiased selection:bg-brand-purple selection:text-[#101915]">
         <ThemeProvider>
           <VoiceProviderProvider>
             <MotionProvider>

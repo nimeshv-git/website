@@ -10,7 +10,7 @@ import { AccommodationsScrollExpansion } from "@/components/AccommodationsScroll
 import { TopographicBackdrop } from "@/components/TopographicBackdrop";
 
 export const metadata = {
-  title: "Accommodations | 10xResort.Ai (Demo)",
+  title: "Accommodations | 10xResort.Ai",
   description:
     "Explore Mistwood Canopy Treehouse, Azure Private Pool Villa, Spicewood Heritage Villa, TerraStone Cave Suite, and Highland Serenity Cottage.",
 };
@@ -64,7 +64,7 @@ export default function AccommodationsPage() {
                     <div className="flex flex-wrap items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.2em] text-brand-lavender">
                       <span>0{index + 1}</span>
                       <span aria-hidden="true">·</span>
-                      <span>Demo Rate: {room.rate}</span>
+                      <span>Rate: {room.rate}</span>
                     </div>
                   </ScrollReveal>
 

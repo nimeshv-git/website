@@ -19,27 +19,27 @@ interface CanvasCard {
 
 const ALL_CARDS: CanvasCard[] = [
   // Scenery
-  { id: "sc-01", src: "/images/scenery-01.jpg", title: "Misty Forest Canopy", category: "scenery", w: 300, h: 210, rot: -1.8 },
+  { id: "sc-01", src: "/images/Gemini_Generated_Image_xs5xgcxs5xgcxs5x.png", title: "Golden Sunbeams & Tea Hills", category: "scenery", w: 300, h: 210, rot: -1.8 },
   { id: "sc-02", src: "/images/scenery-02.jpg", title: "Winter Highland Ridge", category: "scenery", w: 260, h: 310, rot: 1.4 },
-  { id: "sc-03", src: "/images/scenery-03.jpg", title: "Emerald Valley Fog", category: "scenery", w: 340, h: 230, rot: -0.9 },
+  { id: "sc-03", src: "/images/Gemini_Generated_Image_xs5xgcxs5xgcxs5x (1).png", title: "Sunlit Valley Mist", category: "scenery", w: 340, h: 230, rot: -0.9 },
   { id: "sc-04", src: "/images/scenery-04.jpg", title: "Dawn Plantation Mist", category: "scenery", w: 270, h: 200, rot: 2.1 },
   { id: "sc-05", src: "/images/scenery-05.jpg", title: "Silver Cloud Slopes", category: "scenery", w: 310, h: 240, rot: -1.3 },
   { id: "sc-06", src: "/images/scenery-06.jpg", title: "High-Altitude Pines", category: "scenery", w: 250, h: 290, rot: 1.1 },
   { id: "sc-08", src: "/images/scenery-08.jpg", title: "Veiled Ridge Morning", category: "scenery", w: 320, h: 220, rot: -2.0 },
   { id: "sc-09", src: "/images/scenery-09.jpg", title: "Cardamom Estate Mist", category: "scenery", w: 280, h: 210, rot: 1.6 },
-  { id: "sc-10", src: "/images/scenery-10.jpg", title: "Silent Woodland Horizon", category: "scenery", w: 300, h: 230, rot: -0.8 },
-  { id: "sc-11", src: "/images/scenery-11.jpg", title: "Winter Dew Hills", category: "scenery", w: 260, h: 200, rot: 1.5 },
+  { id: "sc-10", src: "/images/Gemini_Generated_Image_xs5xgcxs5xgcxs5x (2).png", title: "Golden Mist Woodland", category: "scenery", w: 300, h: 230, rot: -0.8 },
+  { id: "sc-11", src: "/images/Gemini_Generated_Image_xs5xgcxs5xgcxs5x (3).png", title: "Sunlit Ridge Morning", category: "scenery", w: 260, h: 200, rot: 1.5 },
   { id: "sc-12", src: "/images/scenery-12.jpg", title: "Misty Terrace View", category: "scenery", w: 330, h: 230, rot: -1.4 },
 
   // Jeep Safari
   { id: "sf-01", src: "/images/safari-01.jpg", title: "Highland Safari Trail", category: "safari", w: 310, h: 220, rot: 1.2 },
   { id: "sf-02", src: "/images/safari-02.jpg", title: "4x4 Ridge Expedition", category: "safari", w: 280, h: 210, rot: -1.6 },
-  { id: "sf-03", src: "/images/safari-03.jpg", title: "Wayanad Sanctuary Track", category: "safari", w: 330, h: 240, rot: 0.9 },
-  { id: "sf-04", src: "/images/safari-04.jpg", title: "Off-Road Forest Crossing", category: "safari", w: 270, h: 210, rot: -1.2 },
-  { id: "sf-05", src: "/images/safari-05.jpg", title: "Misty Dirt Trail", category: "safari", w: 290, h: 220, rot: 1.8 },
+  { id: "sf-03", src: "/images/Gemini_Generated_Image_xs5xgcxs5xgcxs5x (1).png", title: "Wayanad Sanctuary Track", category: "safari", w: 330, h: 240, rot: 0.9 },
+  { id: "sf-04", src: "/images/Gemini_Generated_Image_xs5xgcxs5xgcxs5x (2).png", title: "Off-Road Forest Crossing", category: "safari", w: 270, h: 210, rot: -1.2 },
+  { id: "sf-05", src: "/images/Gemini_Generated_Image_xs5xgcxs5xgcxs5x (3).png", title: "Misty Dirt Trail", category: "safari", w: 290, h: 220, rot: 1.8 },
   { id: "sf-06", src: "/images/safari-06.jpg", title: "Backcountry Estate Drive", category: "safari", w: 310, h: 230, rot: -0.7 },
   { id: "sf-07", src: "/images/safari-07.jpg", title: "Cloudline Jeep Climb", category: "safari", w: 260, h: 210, rot: 1.3 },
-  { id: "sf-08", src: "/images/safari-08.jpg", title: "Wilderness Reserve Path", category: "safari", w: 300, h: 220, rot: -1.5 },
+  { id: "sf-08", src: "/images/Gemini_Generated_Image_xs5xgcxs5xgcxs5x (4).png", title: "Wilderness River Path", category: "safari", w: 300, h: 220, rot: -1.5 },
 
   // Wildlife
   { id: "wl-01", src: "/images/wildlife-01.jpg", title: "Woodland Elephant", category: "wildlife", w: 300, h: 220, rot: -1.1 },
@@ -49,15 +49,15 @@ const ALL_CARDS: CanvasCard[] = [
   { id: "wl-05", src: "/images/wildlife-05.jpg", title: "Gentle Giant Encounter", category: "wildlife", w: 320, h: 230, rot: -1.8 },
   { id: "wl-06", src: "/images/wildlife-06.jpg", title: "Canopy Songbird", category: "wildlife", w: 250, h: 200, rot: 1.1 },
   { id: "wl-07", src: "/images/wildlife-07.jpg", title: "Misty Trail Wildlife", category: "wildlife", w: 290, h: 220, rot: -1.3 },
-  { id: "wl-08", src: "/images/wildlife-08.jpg", title: "Emerald Reserve Fauna", category: "wildlife", w: 270, h: 210, rot: 1.9 },
+  { id: "wl-08", src: "/images/wildlife-09.jpg", title: "Emerald Reserve Fauna", category: "wildlife", w: 270, h: 210, rot: 1.9 },
   { id: "wl-09", src: "/images/wildlife-09.jpg", title: "Quiet Herd in Mist", category: "wildlife", w: 330, h: 230, rot: -0.6 },
   { id: "wl-10", src: "/images/wildlife-10.jpg", title: "Highland Sanctuary Life", category: "wildlife", w: 280, h: 210, rot: 1.2 },
 
   // Night Foggy Scenery
-  { id: "nf-01", src: "/images/nightfog-01.jpg", title: "Lanterns in Night Fog", category: "nightfog", w: 310, h: 220, rot: 1.5 },
-  { id: "nf-02", src: "/images/nightfog-02.jpg", title: "Luminescent Mist Trees", category: "nightfog", w: 270, h: 260, rot: -1.4 },
-  { id: "nf-03", src: "/images/nightfog-03.jpg", title: "Silver Foggy Night", category: "nightfog", w: 330, h: 230, rot: 0.8 },
-  { id: "nf-04", src: "/images/nightfog-04.jpg", title: "Bonfire Embers in Woods", category: "nightfog", w: 280, h: 210, rot: -1.7 },
+  { id: "nf-01", src: "/images/Gemini_Generated_Image_92vtmh92vtmh92vt.png", title: "Hillside Villas at Night", category: "nightfog", w: 310, h: 220, rot: 1.5 },
+  { id: "nf-02", src: "/images/Gemini_Generated_Image_elg7felg7felg7fe.png", title: "Luminescent Mist Cottage", category: "nightfog", w: 270, h: 260, rot: -1.4 },
+  { id: "nf-03", src: "/images/Gemini_Generated_Image_elg7felg7felg7fe (3).png", title: "Canopy Treehouse Night", category: "nightfog", w: 330, h: 230, rot: 0.8 },
+  { id: "nf-04", src: "/images/Gemini_Generated_Image_92vtmh92vtmh92vt (1).png", title: "Golden Lantern Pavilion", category: "nightfog", w: 280, h: 210, rot: -1.7 },
   { id: "nf-05", src: "/images/nightfog-05.jpg", title: "Twilight Timber Glow", category: "nightfog", w: 300, h: 220, rot: 1.2 },
   { id: "nf-06", src: "/images/nightfog-06.jpg", title: "Midnight Canopy Mist", category: "nightfog", w: 260, h: 200, rot: -0.9 },
   { id: "nf-07", src: "/images/nightfog-07.jpg", title: "Fireside Evening Calm", category: "nightfog", w: 310, h: 230, rot: 1.6 },
@@ -66,18 +66,18 @@ const ALL_CARDS: CanvasCard[] = [
   { id: "nf-10", src: "/images/nightfog-10.jpg", title: "Warm Hearth & Winter Fog", category: "nightfog", w: 270, h: 210, rot: -1.5 },
 
   // Food & Spices
-  { id: "fd-01", src: "/images/exp-dining-spice.jpg", title: "The Spice Table Spread", category: "food", w: 310, h: 220, rot: -1.2 },
-  { id: "fd-02", src: "/images/food-02.jpg", title: "Regional Harvest Platter", category: "food", w: 280, h: 210, rot: 1.5 },
-  { id: "fd-03", src: "/images/food-03.jpg", title: "Estate Spice Alchemy", category: "food", w: 320, h: 230, rot: -0.8 },
+  { id: "fd-01", src: "/images/Gemini_Generated_Image_gt91dugt91dugt91.png", title: "The Spice Table Spread", category: "food", w: 310, h: 220, rot: -1.2 },
+  { id: "fd-02", src: "/images/food-04.jpg", title: "Regional Harvest Platter", category: "food", w: 280, h: 210, rot: 1.5 },
+  { id: "fd-03", src: "/images/food-08.jpg", title: "Estate Spice Alchemy", category: "food", w: 320, h: 230, rot: -0.8 },
   { id: "fd-04", src: "/images/food-04.jpg", title: "Artisanal Kerala Cuisine", category: "food", w: 270, h: 210, rot: 1.8 },
-  { id: "fd-05", src: "/images/food-05.jpg", title: "Cardamom & Peppercorns", category: "food", w: 290, h: 220, rot: -1.4 },
-  { id: "fd-06", src: "/images/food-06.jpg", title: "Slow-Cooked Heritage Dish", category: "food", w: 310, h: 220, rot: 1.1 },
-  { id: "fd-07", src: "/images/food-07.jpg", title: "Fresh Mountain Brew", category: "food", w: 260, h: 200, rot: -1.6 },
+  { id: "fd-05", src: "/images/food-11.jpg", title: "Cardamom & Peppercorns", category: "food", w: 290, h: 220, rot: -1.4 },
+  { id: "fd-06", src: "/images/food-08.jpg", title: "Slow-Cooked Heritage Dish", category: "food", w: 310, h: 220, rot: 1.1 },
+  { id: "fd-07", src: "/images/food-11.jpg", title: "Fresh Mountain Brew", category: "food", w: 260, h: 200, rot: -1.6 },
   { id: "fd-08", src: "/images/food-08.jpg", title: "Seasonal Chef Tasting", category: "food", w: 330, h: 230, rot: 0.9 },
-  { id: "fd-09", src: "/images/food-09.jpg", title: "Plantation Spice Pantry", category: "food", w: 280, h: 210, rot: -1.1 },
-  { id: "fd-10", src: "/images/food-10.jpg", title: "Traditional Kerala Sadhya", category: "food", w: 310, h: 220, rot: 1.4 },
+  { id: "fd-09", src: "/images/food-04.jpg", title: "Plantation Spice Pantry", category: "food", w: 280, h: 210, rot: -1.1 },
+  { id: "fd-10", src: "/images/Gemini_Generated_Image_gt91dugt91dugt91.png", title: "Grand Candlelit Table", category: "food", w: 310, h: 220, rot: 1.4 },
   { id: "fd-11", src: "/images/food-11.jpg", title: "Evening Hearth Bites", category: "food", w: 270, h: 210, rot: -1.3 },
-  { id: "fd-12", src: "/images/food-12.jpg", title: "Candlelit Dining Craft", category: "food", w: 300, h: 220, rot: 1.2 },
+  { id: "fd-12", src: "/images/Gemini_Generated_Image_gt91dugt91dugt91.png", title: "Candlelit Dining Craft", category: "food", w: 300, h: 220, rot: 1.2 },
 ];
 
 const FILTERS: { id: MoodFilter; label: string }[] = [

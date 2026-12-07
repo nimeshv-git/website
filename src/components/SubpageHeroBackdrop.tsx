@@ -9,7 +9,7 @@ const AMBIENT_IMAGES = [
   { src: "/images/jungle-view-treehuts.jpg", alt: "Jungle view treehuts" },
   { src: "/images/room-pool-villa.jpg", alt: "Private pool villa" },
   { src: "/images/intro-plantation-landscape.jpg", alt: "Plantation valley" },
-  { src: "/images/exp-nature-trail.jpg", alt: "Morning forest trail" },
+  { src: "/images/Gemini_Generated_Image_xs5xgcxs5xgcxs5x (4).png", alt: "Morning forest trail" },
 ];
 
 export function SubpageHeroBackdrop() {

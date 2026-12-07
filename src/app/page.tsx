@@ -31,8 +31,8 @@ export default function HomePage() {
       <section className="relative overflow-hidden bg-surface-base py-28 text-ink-primary md:py-36">
         <div className="absolute inset-0 opacity-24">
           <Image
-            src="/images/nightfog-03.jpg"
-            alt="Foggy night forest backdrop at 10xResort.Ai"
+            src="/images/Gemini_Generated_Image_92vtmh92vtmh92vt.png"
+            alt="Illuminated hillside villas in misty highlands at 10xResort.Ai"
             fill
             sizes="100vw"
             className="object-cover"
@@ -64,7 +64,7 @@ export default function HomePage() {
             </h2>
 
             <p className="mx-auto max-w-xl text-sm leading-relaxed text-ink-secondary">
-              {RESORT_BRAND.demoDisclaimer}
+              {RESORT_BRAND.story}
             </p>
 
             <div className="flex flex-wrap items-center justify-center gap-6 pt-3">

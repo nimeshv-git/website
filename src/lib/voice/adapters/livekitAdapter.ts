@@ -196,7 +196,7 @@ export class LiveKitVoiceAdapter implements VoiceProviderAdapter {
         await this.dispose();
         throw new Error(
           /permission|notallowed|denied/i.test(msg)
-            ? "Microphone permission was denied. Please allow microphone access to talk with Carmelia AI."
+            ? "Microphone permission was denied. Please allow microphone access to talk with 10xResort.Ai."
             : msg
         );
       }

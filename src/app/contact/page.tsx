@@ -53,7 +53,7 @@ export default function ContactPage() {
               </p>
               <h1 className="heading-display mt-4 font-serif font-normal text-ink-primary">
                 Contact &amp;{" "}
-                <span className="italic text-brand-lavender">Demo Enquiry</span>
+                <span className="italic text-brand-lavender">Enquiry</span>
               </h1>
               <p className="mt-5 max-w-2xl text-base leading-relaxed text-ink-secondary">
                 This website is a demo showcase for{" "}
@@ -186,7 +186,7 @@ export default function ContactPage() {
               >
                 <div className="flex items-center justify-between">
                   <h2 className="font-serif text-xl text-ink-primary">
-                    10xResort Demo Details
+                    10xResort Concierge Details
                   </h2>
                   <span className="rounded-full bg-moss/25 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.16em] text-ink-primary">
                     Placeholder
@@ -198,11 +198,11 @@ export default function ContactPage() {
                 </p>
                 <dl className="space-y-2 text-xs text-ink-secondary">
                   <div>
-                    <dt className="font-semibold text-ink-primary">Demo Phone:</dt>
+                    <dt className="font-semibold text-ink-primary">Phone:</dt>
                     <dd>{DEMO_RESORT_CONTACT.phone}</dd>
                   </div>
                   <div>
-                    <dt className="font-semibold text-ink-primary">Demo Email:</dt>
+                    <dt className="font-semibold text-ink-primary">Email:</dt>
                     <dd>{DEMO_RESORT_CONTACT.email}</dd>
                   </div>
                   <div>
@@ -226,7 +226,7 @@ export default function ContactPage() {
                 className="rounded-sm border border-line-subtle bg-surface-card p-8 md:p-10 shadow-xl"
               >
                 <h2 className="font-serif text-3xl text-ink-primary">
-                  Send a Demo Enquiry
+                  Send an Enquiry
                 </h2>
                 <p className="mt-2 flex items-start gap-2 text-xs text-ink-muted">
                   <Info className="mt-0.5 h-4 w-4 text-brand-lavender shrink-0" />
@@ -240,7 +240,7 @@ export default function ContactPage() {
                   <div className="mt-8 rounded-sm border border-brand-lavender/35 bg-surface-forest/60 p-6 text-ink-primary space-y-3">
                     <div className="flex items-center gap-2 font-semibold">
                       <CheckCircle2 className="h-5 w-5 text-brand-lavender" />
-                      <span>Demo Form Validated</span>
+                      <span>Enquiry Validated</span>
                     </div>
                     <p className="text-sm leading-relaxed text-ink-secondary">
                       Thank you, <strong>{name}</strong>. This is a
@@ -265,7 +265,7 @@ export default function ContactPage() {
                       }}
                       className="rounded-full border border-brand-lavender/50 px-5 py-2 text-[11px] font-semibold uppercase tracking-[0.16em] text-brand-lavender hover:bg-brand-lavender hover:text-[#0B0D0C] transition-colors"
                     >
-                      Reset Demo Form
+                      Reset Form
                     </button>
                   </div>
                 ) : (
@@ -334,7 +334,7 @@ export default function ContactPage() {
                         required
                         value={subject}
                         onChange={(e) => setSubject(e.target.value)}
-                        placeholder="e.g. Mistwood Canopy Treehouse Enquiry (Demo)"
+                        placeholder="e.g. Mistwood Canopy Treehouse Enquiry"
                         className="mt-2 w-full rounded-sm border border-line-subtle bg-surface-base px-4 py-3 text-sm text-ink-primary placeholder:text-ink-muted/60 focus:border-brand-lavender focus:outline-none focus:ring-1 focus:ring-brand-lavender"
                       />
                     </div>
@@ -361,7 +361,7 @@ export default function ContactPage() {
                       type="submit"
                       className="rounded-full bg-ink-primary px-8 py-3.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-surface-base transition-colors hover:bg-brand-lavender hover:text-[#0B0D0C] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-lavender"
                     >
-                      Validate Demo Enquiry
+                      Validate Enquiry
                     </button>
                   </form>
                 )}

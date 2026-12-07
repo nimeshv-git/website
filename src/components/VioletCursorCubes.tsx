@@ -86,8 +86,8 @@ export function VioletCursorCubes() {
             const fillAlpha = (isLight ? 0.08 : 0.11) * intensity;
             const strokeAlpha = (isLight ? 0.18 : 0.24) * intensity;
 
-            ctx.fillStyle = `rgba(118, 82, 165, ${fillAlpha})`;
-            ctx.strokeStyle = `rgba(183, 160, 218, ${strokeAlpha})`;
+            ctx.fillStyle = `rgba(201, 138, 53, ${fillAlpha})`;
+            ctx.strokeStyle = `rgba(229, 180, 91, ${strokeAlpha})`;
             ctx.lineWidth = 1;
 
             const pad = 3;

@@ -148,7 +148,7 @@ export const PRODUCT_SLOTS: ProductShowcaseSlot[] = [
       "Core capability placeholder 03",
       "Live walkthrough link placeholder",
     ],
-    previewImage: "/images/exp-nature-trail.jpg",
+    previewImage: "/images/Gemini_Generated_Image_xs5xgcxs5xgcxs5x (4).png",
     previewAlt: "Placeholder visual frame for 10xDS Product Slot 03",
     demoLinkLabel: "Demo & Documentation Link (Pending)",
     ctaHref: "/contact",

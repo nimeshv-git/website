@@ -83,8 +83,8 @@ export function WinterSnowfall() {
         ctx.beginPath();
         ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
         ctx.fillStyle = isLight
-          ? `rgba(118, 82, 165, ${f.alpha * 0.6})`
-          : `rgba(242, 239, 232, ${f.alpha})`;
+          ? `rgba(201, 138, 53, ${f.alpha * 0.55})`
+          : `rgba(245, 240, 229, ${f.alpha})`;
         ctx.fill();
       }
 

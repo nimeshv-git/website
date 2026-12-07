@@ -19,9 +19,9 @@ export function ResortLogo({
   const { theme } = useTheme();
   const isDarkBg = variant === "auto" ? theme === "dark" : variant === "dark";
 
-  const textColor = isDarkBg ? "text-[#F2EFE8]" : "text-[#10251B]";
-  const aiColor = isDarkBg ? "text-[#B7A0DA]" : "text-[#6B469B]";
-  const subColor = isDarkBg ? "text-[#9EA49E]" : "text-[#526B55]";
+  const textColor = isDarkBg ? "text-[#F5F0E5]" : "text-[#101915]";
+  const aiColor = isDarkBg ? "text-[#E5B45B]" : "text-[#9A6118]";
+  const subColor = isDarkBg ? "text-[#A8B3A0]" : "text-[#526758]";
 
   const sizeClasses =
     size === "lg"
@@ -45,9 +45,9 @@ export function ResortLogo({
         >
           <defs>
             <linearGradient id="resortStaticWave" x1="0%" y1="50%" x2="100%" y2="0%">
-              <stop offset="0%" stopColor="#7652A5" />
-              <stop offset="55%" stopColor="#B7A0DA" />
-              <stop offset="100%" stopColor="#526B55" />
+              <stop offset="0%" stopColor="#C98A35" />
+              <stop offset="55%" stopColor="#E5B45B" />
+              <stop offset="100%" stopColor="#304B3A" />
             </linearGradient>
           </defs>
           <path
@@ -58,7 +58,7 @@ export function ResortLogo({
           />
           <path
             d="M 18 24 C 34 8, 52 34, 78 24"
-            stroke="#7652A5"
+            stroke="#C98A35"
             strokeOpacity="0.45"
             strokeWidth="1"
             strokeLinecap="round"

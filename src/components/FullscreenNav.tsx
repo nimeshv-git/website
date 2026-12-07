@@ -52,7 +52,7 @@ const NAV_ITEMS = [
     number: "05",
     label: "Contact",
     subtitle: "Plan Your Escape · 10xDS Verified Corporate Desk",
-    preview: "/images/exp-nature-trail.jpg",
+    preview: "/images/Gemini_Generated_Image_xs5xgcxs5xgcxs5x (4).png",
   },
 ];
 

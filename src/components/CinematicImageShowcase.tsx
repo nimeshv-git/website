@@ -23,7 +23,7 @@ const SHOWCASE_FRAMES: ShowcaseFrame[] = [
     category: "Scenery · Winter Highlands",
     caption:
       "Cool mountain fog drifting quietly over lush tea and spice slopes at sunrise.",
-    image: "/images/scenery-03.jpg",
+    image: "/images/Gemini_Generated_Image_xs5xgcxs5xgcxs5x.png",
     alt: "Misty green mountain forest valley in winter morning light",
   },
   {
@@ -32,7 +32,7 @@ const SHOWCASE_FRAMES: ShowcaseFrame[] = [
     category: "Jeep Safari · Off-Road Trails",
     caption:
       "Guided 4x4 trails winding through mist-covered plantation ridges and forest lookouts.",
-    image: "/images/safari-03.jpg",
+    image: "/images/Gemini_Generated_Image_xs5xgcxs5xgcxs5x (1).png",
     alt: "Off-road safari expedition along wooded highland tracks",
   },
   {
@@ -50,7 +50,7 @@ const SHOWCASE_FRAMES: ShowcaseFrame[] = [
     category: "Night Foggy Scenery · Bonfire",
     caption:
       "Lantern warmth and crackling bonfires nestled beneath towering, mist-veiled trees.",
-    image: "/images/nightfog-03.jpg",
+    image: "/images/Gemini_Generated_Image_92vtmh92vtmh92vt.png",
     alt: "Atmospheric foggy night forest scene with warm illumination",
   },
   {
@@ -59,7 +59,7 @@ const SHOWCASE_FRAMES: ShowcaseFrame[] = [
     category: "Food · Regional Culinary Craft",
     caption:
       "Authentic Kerala flavours, estate-grown spices, and comforting regional dishes.",
-    image: "/images/food-10.jpg",
+    image: "/images/Gemini_Generated_Image_gt91dugt91dugt91.png",
     alt: "Traditional regional culinary spread inspired by Kerala spices",
   },
   {

@@ -3,10 +3,8 @@
 import React, { useState, useEffect, lazy, Suspense } from "react";
 import Link from "next/link";
 import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
-import { MessageSquare, X, Sparkles, Settings } from "lucide-react";
-import { CINEMATIC_EASE, LUXURY_EASE } from "@/lib/motion";
-import { ConciergeModeToggle } from "@/components/concierge/ConciergeModeToggle";
-import { ConciergeVoiceInterface } from "@/components/concierge/ConciergeVoiceInterface";
+import { MessageSquare, X, Sparkles, Settings, UserRound, RotateCcw } from "lucide-react";
+import { CINEMATIC_EASE } from "@/lib/motion";
 import { ConciergeChatInterface } from "@/components/concierge/ConciergeChatInterface";
 import { useVoiceConcierge } from "@/components/concierge/VoiceProviderContext";
 
@@ -26,7 +24,7 @@ export function triggerOpenConcierge() {
 
 export function FloatingAIConcierge() {
   const [isOpen, setIsOpen] = useState(false);
-  const { state, toggleAvatar } = useVoiceConcierge();
+  const { state, toggleAvatar, resetConversation } = useVoiceConcierge();
   const shouldReduceMotion = useReducedMotion();
 
   useEffect(() => {
@@ -37,47 +35,67 @@ export function FloatingAIConcierge() {
 
   useEffect(() => {
     if (!isOpen) return;
-    const prevOverflow = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") setIsOpen(false);
     };
     window.addEventListener("keydown", onKeyDown);
-    return () => {
-      document.body.style.overflow = prevOverflow;
-      window.removeEventListener("keydown", onKeyDown);
-    };
+    return () => window.removeEventListener("keydown", onKeyDown);
   }, [isOpen]);
 
-  const activeOrSelectedLabel =
-    (state.activeProvider ?? state.selectedProvider) === "vapi"
-      ? "Vapi"
-      : "LiveKit";
+  const isConfigured = state.availability[state.selectedProvider];
+
+  const statusInfo = (() => {
+    if (state.connectionStatus === "connecting") {
+      return { label: "Connecting...", dotClass: "bg-brand-lavender animate-pulse" };
+    }
+    if (state.connectionStatus === "reconnecting") {
+      return { label: "Reconnecting...", dotClass: "bg-brand-lavender animate-pulse" };
+    }
+    if (state.connectionStatus === "error") {
+      return { label: "Connection Issue", dotClass: "bg-red-400" };
+    }
+    if (state.connectionStatus === "connected") {
+      if (state.isMuted) {
+        return { label: "Microphone Muted", dotClass: "bg-amber-400" };
+      }
+      if (state.conversationStatus === "speaking") {
+        return { label: "10xResort.Ai Speaking", dotClass: "bg-brand-lavender animate-pulse" };
+      }
+      if (state.conversationStatus === "processing") {
+        return { label: "Thinking...", dotClass: "bg-brand-lavender animate-pulse" };
+      }
+      return { label: "Listening...", dotClass: "bg-emerald-400 animate-pulse" };
+    }
+    if (state.availabilityLoaded && !isConfigured) {
+      return { label: "Setup Required", dotClass: "bg-ink-muted" };
+    }
+    return { label: "Voice Concierge Ready", dotClass: "bg-brand-lavender" };
+  })();
 
   return (
     <>
-      {/* Bottom-Right Floating AI Concierge Bubble */}
+      {/* Bottom-Right Floating Launcher */}
       <div className="fixed bottom-5 right-5 sm:bottom-7 sm:right-7 z-50">
         <button
           type="button"
           onClick={() => setIsOpen((prev) => !prev)}
           aria-expanded={isOpen}
           aria-label={isOpen ? "Close AI Concierge" : "Open AI Concierge"}
-          className="violet-card-hover group relative flex items-center gap-3 rounded-full bg-surface-card/95 px-4 py-3 sm:px-5 sm:py-3.5 text-ink-primary backdrop-blur-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-lavender"
+          className="violet-card-hover group relative flex items-center gap-3 rounded-full bg-surface-card px-4 py-3 sm:px-5 sm:py-3 text-ink-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-lavender"
         >
-          <span className="relative flex h-9 w-9 items-center justify-center rounded-full bg-brand-purple text-[#F2EFE8] shadow-[0_0_20px_rgba(118,82,165,0.5)] transition-transform duration-300 group-hover:scale-105">
+          <span className="relative flex h-9 w-9 items-center justify-center rounded-full bg-brand-purple text-[#101915] shadow-[0_0_18px_rgba(201,138,53,0.38)] transition-transform duration-300 group-hover:scale-105">
             {isOpen ? (
               <X className="h-4 w-4" />
             ) : (
               <Sparkles className="h-4 w-4" />
             )}
             {!isOpen && !shouldReduceMotion && (
-              <span className="absolute inset-0 rounded-full border border-brand-lavender/60 animate-ping opacity-30" />
+              <span className="absolute inset-0 rounded-full border border-brand-lavender/60 animate-ping opacity-25" />
             )}
           </span>
           <span className="hidden sm:flex flex-col items-start text-left pr-1">
             <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-brand-lavender">
-              Carmelia AI · {activeOrSelectedLabel}
+              10xResort.Ai
             </span>
             <span className="text-xs font-medium text-ink-primary">
               {isOpen ? "Close Concierge" : "AI Concierge"}
@@ -90,121 +108,124 @@ export function FloatingAIConcierge() {
         </button>
       </div>
 
-      {/* Concierge Popup Modal / Mobile Bottom Sheet */}
+      {/* True Floating Bottom-Right Widget (Unblurred, Non-Obscuring) */}
       <AnimatePresence>
         {isOpen && (
-          <motion.div
+          <motion.aside
             role="dialog"
-            aria-modal="true"
             aria-label="Carmelia Haven AI Concierge"
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            transition={{ duration: 0.28, ease: LUXURY_EASE }}
-            onClick={() => setIsOpen(false)}
-            className="fixed inset-0 z-[65] flex items-end justify-center sm:justify-end bg-black/50 p-3 pb-[calc(env(safe-area-inset-bottom)+5.25rem)] sm:p-6 sm:pb-24"
+            initial={
+              shouldReduceMotion
+                ? { opacity: 0 }
+                : { opacity: 0, y: 18, scale: 0.97 }
+            }
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            exit={
+              shouldReduceMotion
+                ? { opacity: 0 }
+                : { opacity: 0, y: 14, scale: 0.97 }
+            }
+            transition={{ duration: 0.3, ease: CINEMATIC_EASE }}
+            className={`fixed z-[65] bottom-[calc(env(safe-area-inset-bottom)+5.25rem)] left-2.5 right-2.5 sm:left-auto sm:bottom-24 sm:right-7 flex flex-col overflow-hidden rounded-xl border border-brand-lavender/30 bg-surface-elevated text-ink-primary shadow-[0_20px_56px_-14px_rgba(0,0,0,0.72)] transition-[width,max-width,height] duration-300 ${
+              state.avatarEnabled
+                ? "h-[min(calc(100dvh-6.75rem),640px)] max-h-[calc(100dvh-6.75rem)] sm:h-[min(calc(100dvh-7.5rem),640px)] sm:max-h-[calc(100dvh-7.5rem)] sm:w-[min(92vw,840px)]"
+                : "h-[min(calc(100dvh-6.75rem),620px)] max-h-[calc(100dvh-6.75rem)] sm:h-[min(calc(100dvh-7.5rem),620px)] sm:max-h-[calc(100dvh-7.5rem)] sm:w-[440px]"
+            }`}
           >
-            <motion.div
-              initial={
-                shouldReduceMotion
-                  ? { opacity: 0 }
-                  : { opacity: 0, y: 24, scale: 0.96 }
-              }
-              animate={{ opacity: 1, y: 0, scale: 1 }}
-              exit={
-                shouldReduceMotion
-                  ? { opacity: 0 }
-                  : { opacity: 0, y: 18, scale: 0.97 }
-              }
-              transition={{ duration: 0.4, ease: CINEMATIC_EASE }}
-              onClick={(e) => e.stopPropagation()}
-              className={`relative flex h-[min(calc(100dvh-6.5rem),680px)] max-h-[calc(100dvh-6.5rem)] sm:h-[min(calc(100dvh-7.5rem),700px)] sm:max-h-[calc(100dvh-7.5rem)] w-full flex-col overflow-hidden rounded-sm border border-brand-lavender/35 bg-surface-elevated text-ink-primary shadow-[0_32px_90px_-15px_rgba(0,0,0,0.75)] transition-[max-width] duration-500 ${
-                state.avatarEnabled
-                  ? "max-w-[min(94vw,64rem)]"
-                  : "max-w-[min(94vw,42rem)]"
-              }`}
-            >
-              {/* Subtle Violet-Forest Atmospheric Glow */}
-              <div
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-0 opacity-65"
-                style={{
-                  background:
-                    "radial-gradient(circle at 15% 15%, var(--mist-violet), transparent 55%), radial-gradient(circle at 85% 90%, var(--mist-forest), transparent 55%)",
-                }}
-              />
-
-              {/* Popup Header (Fixed) */}
-              <div className="relative z-10 shrink-0 flex flex-wrap items-center justify-between gap-3 border-b border-line-subtle px-5 py-4 sm:px-6">
-                <div>
-                  <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-brand-lavender">
-                    {state.activeProvider
-                      ? `Connected · ${activeOrSelectedLabel}`
-                      : `Selected Provider · ${activeOrSelectedLabel}`}
-                  </p>
-                  <h2 className="font-serif text-xl sm:text-2xl text-ink-primary">
-                    Carmelia Haven AI Concierge
+            {/* Compact Fixed Header */}
+            <header className="shrink-0 flex items-center justify-between gap-2 border-b border-line-subtle bg-surface-card/70 px-4 py-3">
+              <div className="flex min-w-0 items-center gap-2.5">
+                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-brand-lavender/45 bg-surface-base text-brand-lavender">
+                  <UserRound className="h-4 w-4" aria-hidden="true" />
+                </div>
+                <div className="min-w-0">
+                  <h2 className="whitespace-nowrap font-serif text-base sm:text-lg leading-tight text-ink-primary">
+                    AI Concierge
                   </h2>
-                </div>
-
-                <div className="flex flex-wrap items-center gap-2.5">
-                  <ConciergeModeToggle
-                    avatarEnabled={state.avatarEnabled}
-                    onToggle={() => void toggleAvatar()}
-                  />
-                  <Link
-                    href="/settings"
-                    onClick={() => setIsOpen(false)}
-                    aria-label="Open Voice Provider Settings"
-                    title="Voice Provider Settings"
-                    className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-line-subtle bg-surface-card text-ink-secondary transition-colors hover:border-brand-lavender hover:text-ink-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-lavender"
-                  >
-                    <Settings className="h-4 w-4" />
-                  </Link>
-                  <button
-                    type="button"
-                    onClick={() => setIsOpen(false)}
-                    aria-label="Close AI Concierge popup"
-                    className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-line-subtle bg-surface-card text-ink-secondary transition-colors hover:border-brand-lavender hover:text-ink-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-lavender"
-                  >
-                    <X className="h-4 w-4" />
-                  </button>
-                </div>
-              </div>
-
-              {/* Popup Body (Flex container; only transcript scrolls) */}
-              <div className="relative z-10 flex min-h-0 flex-1 flex-col p-4 sm:p-6">
-                <div className="grid min-h-0 flex-1 gap-4 lg:grid-cols-12 lg:grid-rows-1">
-                  <AnimatePresence mode="popLayout">
-                    {state.avatarEnabled && (
-                      <div className="min-h-0 lg:col-span-5">
-                        <Suspense
-                          fallback={
-                            <div className="flex aspect-[4/5] w-full items-center justify-center rounded-sm border border-line-subtle bg-surface-card text-xs uppercase tracking-[0.2em] text-brand-lavender">
-                              Preparing Avatar Stage...
-                            </div>
-                          }
-                        >
-                          <ConciergeAvatarPanel />
-                        </Suspense>
-                      </div>
-                    )}
-                  </AnimatePresence>
-
-                  <div
-                    className={`flex min-h-0 flex-col gap-4 ${
-                      state.avatarEnabled ? "lg:col-span-7" : "lg:col-span-12"
-                    }`}
-                  >
-                    <div className="shrink-0">
-                      <ConciergeVoiceInterface />
-                    </div>
-                    <ConciergeChatInterface />
+                  <div className="flex items-center gap-1.5 text-[11px] text-ink-muted">
+                    <span className={`h-1.5 w-1.5 shrink-0 rounded-full ${statusInfo.dotClass}`} />
+                    <span className="truncate">{statusInfo.label}</span>
                   </div>
                 </div>
               </div>
-            </motion.div>
-          </motion.div>
+
+              <div className="flex shrink-0 items-center gap-1.5">
+                <button
+                  type="button"
+                  role="switch"
+                  aria-checked={state.avatarEnabled}
+                  aria-label={
+                    state.avatarEnabled
+                      ? "Disable virtual avatar"
+                      : "Enable virtual avatar"
+                  }
+                  title={state.avatarEnabled ? "Avatar On" : "Avatar Off"}
+                  onClick={() => void toggleAvatar()}
+                  className={`inline-flex h-8 items-center gap-1.5 rounded-full border px-2.5 text-[10px] font-semibold uppercase tracking-[0.14em] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-lavender ${
+                    state.avatarEnabled
+                      ? "border-brand-lavender bg-brand-purple text-[#101915]"
+                      : "border-line-subtle bg-surface-card text-ink-secondary hover:border-brand-lavender hover:text-ink-primary"
+                  }`}
+                >
+                  <UserRound className="h-3.5 w-3.5" />
+                  <span>Avatar</span>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => void resetConversation()}
+                  aria-label="Reset conversation"
+                  title="Reset Conversation"
+                  className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-line-subtle bg-surface-card text-ink-secondary transition-colors hover:border-brand-lavender hover:text-ink-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-lavender"
+                >
+                  <RotateCcw className="h-3.5 w-3.5" />
+                </button>
+
+                <Link
+                  href="/settings"
+                  onClick={() => setIsOpen(false)}
+                  aria-label="Concierge Settings"
+                  title="Concierge Settings"
+                  className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-line-subtle bg-surface-card text-ink-secondary transition-colors hover:border-brand-lavender hover:text-ink-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-lavender"
+                >
+                  <Settings className="h-3.5 w-3.5" />
+                </Link>
+
+                <button
+                  type="button"
+                  onClick={() => setIsOpen(false)}
+                  aria-label="Close AI Concierge"
+                  className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-line-subtle bg-surface-card text-ink-secondary transition-colors hover:border-brand-lavender hover:text-ink-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-lavender"
+                >
+                  <X className="h-3.5 w-3.5" />
+                </button>
+              </div>
+            </header>
+
+            {/* Widget Body */}
+            <div className="flex min-h-0 flex-1 flex-col">
+              {state.avatarEnabled ? (
+                <div className="grid min-h-0 flex-1 gap-3 p-3 md:grid-cols-12 md:grid-rows-1">
+                  <div className="min-h-0 md:col-span-5">
+                    <Suspense
+                      fallback={
+                        <div className="flex h-44 md:h-full w-full items-center justify-center rounded-lg border border-line-subtle bg-surface-card text-[10px] uppercase tracking-[0.2em] text-brand-lavender">
+                          Preparing Avatar...
+                        </div>
+                      }
+                    >
+                      <ConciergeAvatarPanel />
+                    </Suspense>
+                  </div>
+                  <div className="flex min-h-0 flex-col md:col-span-7">
+                    <ConciergeChatInterface />
+                  </div>
+                </div>
+              ) : (
+                <ConciergeChatInterface />
+              )}
+            </div>
+          </motion.aside>
         )}
       </AnimatePresence>
     </>

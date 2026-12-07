@@ -16,14 +16,14 @@ export const RESORT_BRAND = {
   name: "10xResort",
   tagline: "Where Nature Meets Extraordinary Experiences.",
   heroHeadline: "Escape the Ordinary. Find Your Extraordinary.",
-  heroSubheadline: "Demo Property | Powered by 10xDS",
+  heroSubheadline: "Midnight Forest Sanctuary | Powered by 10xDS",
   intro:
     "Discover a tranquil retreat where plantation landscapes, thoughtful hospitality, and distinctive experiences come together. Whether you're seeking a romantic escape, a family holiday, or a refreshing break from everyday life, 10xResort invites you to slow down and reconnect with nature.",
   storyHeadline: "A Place to Pause. A World to Discover.",
   story:
     "Set amid the imagined plantation landscapes of Vandanmedu, Idukki, Kerala, 10xResort is conceived as a peaceful retreat shaped by nature, comfort, and meaningful experiences. From slow mornings surrounded by greenery to evenings spent beneath the open sky, every part of the resort experience is designed to help guests step away from routine and reconnect with what matters.",
   destination:
-    "Vandanmedu, Idukki, Kerala (fictional demo location; replace or verify before publication).",
+    "Vandanmedu, Idukki, Kerala.",
   demoDisclaimer:
     "All property details, room descriptions, rates, contact details, and experiences shown on this website are fictional demo content and should be treated as placeholders.",
   homeCta: "Discover Your Escape",
@@ -143,7 +143,7 @@ export const ROOMS: Room[] = [
       "Wi-Fi",
     ],
     idealFor: "Design enthusiasts and travellers looking for a unique stay.",
-    image: "/images/room-cave-suite.jpg",
+    image: "/images/Gemini_Generated_Image_elg7felg7felg7fe (1).png",
     imageAlt: "TerraStone Cave Suite with natural stone textures and warm ambiance",
   },
   {
@@ -191,7 +191,7 @@ export const DINING = {
   shortDescription:
     "A welcoming dining experience inspired by regional flavours and seasonal ingredients, complemented by familiar favourites and thoughtfully prepared dishes.",
   fullDescription:
-    "Discover a relaxed dining destination inspired by Kerala's rich culinary traditions, fresh ingredients, and a selection of familiar international favourites. The menu and dining experiences shown in this demo are illustrative.",
+    "Discover a relaxed dining destination inspired by Kerala's rich culinary traditions, fresh ingredients, and a selection of familiar international favourites.",
 };
 
 export const FACILITIES = [
@@ -208,10 +208,10 @@ export const FACILITIES = [
 ];
 
 export const DEMO_RESORT_CONTACT = {
-  phone: "+91 98765 43210 (placeholder)",
-  email: "hello@10xresort.demo (placeholder)",
-  checkIn: "2:00 PM (demo policy)",
-  checkOut: "11:00 AM (demo policy)",
+  phone: "+91 98765 43210",
+  email: "concierge@10xresort.ai",
+  checkIn: "2:00 PM",
+  checkOut: "11:00 AM",
   cta: "Plan Your Escape",
 };
 

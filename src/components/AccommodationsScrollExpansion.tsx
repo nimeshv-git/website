@@ -73,8 +73,8 @@ export function AccommodationsScrollExpansion() {
             className="relative h-full w-full will-change-transform"
           >
             <Image
-              src="/images/jungle-view-treehuts.jpg"
-              alt="Elevated wooden treehouse nestled in misty jungle canopy"
+              src="/images/Gemini_Generated_Image_xs5xgcxs5xgcxs5x.png"
+              alt="Golden sunbeams over misty highland tea ridges at 10xResort.Ai"
               fill
               sizes="100vw"
               className="object-cover"
@@ -119,7 +119,7 @@ export function AccommodationsScrollExpansion() {
           >
             <div className="max-w-4xl text-center space-y-4 sm:space-y-6">
               <p className="text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.26em] text-brand-lavender">
-                Five Distinct Retreats · Vandanmedu, Kerala (Demo)
+                Five Distinct Retreats · Vandanmedu, Kerala
               </p>
               <h2 className="heading-editorial font-serif text-ink-primary">
                 Timber, Stone &amp;{" "}
@@ -134,7 +134,7 @@ export function AccommodationsScrollExpansion() {
           {/* Animated Editorial Progress Line & Location Details */}
           <div className="pointer-events-none absolute bottom-5 sm:bottom-8 left-6 right-6 sm:left-12 sm:right-12 z-20 flex items-center gap-4">
             <span className="text-[9px] sm:text-[10px] font-semibold uppercase tracking-[0.22em] text-brand-lavender whitespace-nowrap">
-              Canopy · Heritage · Cave (Demo)
+              Canopy · Heritage · Cave
             </span>
             <div className="relative h-[1.5px] flex-1 overflow-hidden bg-line-subtle">
               <motion.div

@@ -160,7 +160,7 @@ export function ConciergeAvatarPanel() {
                     className="absolute inset-0 rounded-full border border-brand-lavender/45"
                   />
                 )}
-                <div className="relative flex h-16 w-16 items-center justify-center rounded-full border border-brand-lavender/60 bg-surface-elevated shadow-[0_0_28px_rgba(118,82,165,0.4)]">
+                <div className="relative flex h-16 w-16 items-center justify-center rounded-full border border-brand-lavender/60 bg-surface-elevated shadow-[0_0_28px_rgba(201,138,53,0.38)]">
                   {state.avatarError ? (
                     <AlertCircle className="h-6 w-6 text-amber-400" />
                   ) : (
@@ -176,7 +176,7 @@ export function ConciergeAvatarPanel() {
                 <p className="text-xs leading-relaxed text-ink-muted">
                   {state.avatarError
                     ? state.avatarError
-                    : "Start a LiveKit voice call to attach the Beyond Presence avatar video stream."}
+                    : "Start a voice session to attach the virtual concierge video stream."}
                 </p>
               </div>
             </div>

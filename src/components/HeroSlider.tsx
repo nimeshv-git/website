@@ -26,7 +26,7 @@ const HERO_BG_IMAGES = [
     alt: "Panoramic plantation valley and hills in Idukki",
   },
   {
-    src: "/images/exp-nature-trail.jpg",
+    src: "/images/Gemini_Generated_Image_xs5xgcxs5xgcxs5x (4).png",
     alt: "Morning mist drifting along woodland nature trail",
   },
 ];
@@ -40,8 +40,8 @@ const HERO_WALL_COL_A = [
 const HERO_WALL_COL_B = [
   { src: "/images/room-heritage-villa.jpg", alt: "Spicewood Heritage Villa veranda" },
   { src: "/images/room-serenity-cottage.jpg", alt: "Highland Serenity Cottage interior" },
-  { src: "/images/room-cave-suite.jpg", alt: "TerraStone Cave Suite stone architecture" },
-  { src: "/images/exp-dining-spice.jpg", alt: "The Spice Table dining experience" },
+  { src: "/images/Gemini_Generated_Image_elg7felg7felg7fe (1).png", alt: "TerraStone Cave Suite stone architecture" },
+  { src: "/images/Gemini_Generated_Image_gt91dugt91dugt91.png", alt: "The Spice Table dining experience" },
 ];
 
 function VerticalHeroColumn({
@@ -376,7 +376,7 @@ export function HeroSlider() {
             <motion.span
               animate={{ y: ["-10%", "115%"], opacity: [0, 1, 1, 0] }}
               transition={{ duration: 2.1, repeat: Infinity, ease: "easeInOut" }}
-              className="absolute left-1/2 top-0 h-3 w-[3px] -translate-x-1/2 rounded-full bg-brand-lavender shadow-[0_0_8px_rgba(183,160,218,0.85)]"
+              className="absolute left-1/2 top-0 h-3 w-[3px] -translate-x-1/2 rounded-full bg-brand-lavender shadow-[0_0_8px_rgba(229,180,91,0.85)]"
             />
           )}
         </div>

@@ -38,6 +38,7 @@ interface VoiceContextValue {
   toggleMute: () => Promise<void>;
   sendTextMessage: (text: string) => Promise<void>;
   toggleAvatar: () => Promise<void>;
+  resetConversation: () => Promise<void>;
   clearError: () => void;
 }
 
@@ -443,7 +444,7 @@ export function VoiceProviderProvider({
           role: "system",
           text: `Start a ${
             current.selectedProvider === "vapi" ? "Vapi" : "LiveKit"
-          } voice conversation first to speak or send messages to Carmelia AI.`,
+          } voice conversation first to speak or send messages to 10xResort.Ai.`,
           isFinal: true,
         },
       });
@@ -503,6 +504,21 @@ export function VoiceProviderProvider({
     dispatch({ type: "CLEAR_ERROR" });
   }, []);
 
+  const resetConversation = useCallback(async () => {
+    isTransitioningRef.current = true;
+    const nextEpoch = (epochCounterRef.current += 1);
+    try {
+      await disposeAllAdapters();
+      if (beySessionIdRef.current) {
+        await stopBeyondPresenceSession();
+      }
+      dispatch({ type: "RESET_CONVERSATION", epoch: nextEpoch });
+      logVoiceEvent("[VoiceProvider]", "conversation_reset", { epoch: nextEpoch });
+    } finally {
+      isTransitioningRef.current = false;
+    }
+  }, [disposeAllAdapters, stopBeyondPresenceSession]);
+
   return (
     <VoiceProviderContext.Provider
       value={{
@@ -515,6 +531,7 @@ export function VoiceProviderProvider({
         toggleMute,
         sendTextMessage,
         toggleAvatar,
+        resetConversation,
         clearError,
       }}
     >
